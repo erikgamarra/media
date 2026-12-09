@@ -16,3 +16,8 @@ Cada fila de `cola.csv` es una publicación pendiente. Cada domingo Claude progr
 cuya fecha/hora (Lima) ya pasó, con la API oficial de Instagram. Deja `publicado:<id>` o `error:<motivo>` en `estado`.
 Tokens en los secretos del repo: IG_TOKEN_SUELDOCLEAN, IG_TOKEN_METALAB, IG_TOKEN_QUARTERLINE (duran 60 días; se renuevan el domingo).
 Las filas de YouTube se programan el domingo en YouTube Studio; TikTok queda `requiere-erik`.
+
+Notas (tanda del 2026-12-09):
+- En YouTube, `texto` = "Título | Descripción" (separados por " | ").
+- Textos completos por video: metalab/textos.json y sueldoclean/textos-15-26.json.
+- Meta Lab 01, 04 y 07 se rehicieron: el CTA ya no dice "plantilla en la bio", ahora lleva a fiverr.com/metalabventas.
