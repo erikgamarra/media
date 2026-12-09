@@ -1,0 +1,83 @@
+"""Publica en Instagram las filas vencidas de cola.csv (red=instagram, estado=pendiente).
+
+Usa la API de Instagram con inicio de sesión de Instagram (graph.instagram.com).
+Tokens por marca en variables de entorno: IG_TOKEN_SUELDOCLEAN, IG_TOKEN_METALAB, IG_TOKEN_QUARTERLINE.
+"""
+import csv, json, os, sys, time, urllib.parse, urllib.request
+from datetime import datetime, timedelta, timezone
+
+LIMA = timezone(timedelta(hours=-5))
+RAW = "https://raw.githubusercontent.com/erikgamarra/media/main/"
+API = "https://graph.instagram.com"
+COLA = os.path.join(os.path.dirname(__file__), "..", "cola.csv")
+
+
+def call(method, path, params):
+    data = urllib.parse.urlencode(params).encode()
+    url = f"{API}/{path}"
+    if method == "GET":
+        req = urllib.request.Request(url + "?" + data.decode())
+    else:
+        req = urllib.request.Request(url, data=data, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"{e.code} {e.read().decode()[:300]}")
+
+
+def publicar(token, archivo, texto):
+    url = RAW + urllib.parse.quote(archivo)
+    es_video = archivo.lower().endswith((".mp4", ".mov"))
+    params = {"access_token": token, "caption": texto}
+    if es_video:
+        params.update(media_type="REELS", video_url=url, share_to_feed="true")
+    else:
+        params.update(image_url=url)
+    cont = call("POST", "me/media", params)["id"]
+    for _ in range(60):  # hasta ~10 min
+        st = call("GET", cont, {"fields": "status_code", "access_token": token}).get("status_code")
+        if st == "FINISHED":
+            break
+        if st in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"contenedor {cont}: {st}")
+        time.sleep(10)
+    else:
+        raise RuntimeError(f"contenedor {cont}: no terminó de procesar")
+    return call("POST", "me/media_publish", {"creation_id": cont, "access_token": token})["id"]
+
+
+def main():
+    ahora = datetime.now(LIMA)
+    with open(COLA, newline="", encoding="utf-8") as f:
+        filas = list(csv.DictReader(f))
+        campos = list(filas[0].keys()) if filas else ["fecha", "hora", "marca", "red", "archivo", "texto", "estado"]
+    cambios = 0
+    for fila in filas:
+        if fila["red"].strip().lower() != "instagram" or fila["estado"].strip().lower() != "pendiente":
+            continue
+        cuando = datetime.strptime(f"{fila['fecha']} {fila['hora']}", "%Y-%m-%d %H:%M").replace(tzinfo=LIMA)
+        if cuando > ahora:
+            continue
+        token = os.environ.get(f"IG_TOKEN_{fila['marca'].strip().upper()}")
+        if not token:
+            print(f"Sin token para {fila['marca']}; se salta {fila['archivo']}")
+            continue
+        try:
+            pid = publicar(token, fila["archivo"].strip(), fila["texto"])
+            fila["estado"] = f"publicado:{pid}"
+            print(f"OK {fila['marca']} {fila['archivo']} -> {pid}")
+        except Exception as e:  # deja constancia y sigue con las demás
+            fila["estado"] = f"error:{str(e)[:120]}"
+            print(f"ERROR {fila['marca']} {fila['archivo']}: {e}")
+        cambios += 1
+    if cambios:
+        with open(COLA, "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=campos)
+            w.writeheader()
+            w.writerows(filas)
+    print(f"{cambios} fila(s) procesadas")
+
+
+if __name__ == "__main__":
+    sys.exit(main())

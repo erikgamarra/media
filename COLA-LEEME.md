@@ -10,3 +10,9 @@ Cada fila de `cola.csv` es una publicación pendiente. Cada domingo Claude progr
 - archivo: ruta dentro de este repo (p. ej. sueldoclean/videos/15-xxx.mp4)
 - texto: título/descripción (entre comillas si tiene comas)
 - estado: pendiente | programado | requiere-erik (TikTok, mientras no haya vía sin arrastrar)
+
+## Robot de Instagram (sin PC)
+`.github/workflows/publicar-instagram.yml` corre cada 30 min y publica las filas `red=instagram`, `estado=pendiente`
+cuya fecha/hora (Lima) ya pasó, con la API oficial de Instagram. Deja `publicado:<id>` o `error:<motivo>` en `estado`.
+Tokens en los secretos del repo: IG_TOKEN_SUELDOCLEAN, IG_TOKEN_METALAB, IG_TOKEN_QUARTERLINE (duran 60 días; se renuevan el domingo).
+Las filas de YouTube se programan el domingo en YouTube Studio; TikTok queda `requiere-erik`.
