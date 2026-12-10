@@ -6,7 +6,7 @@ El robot `robot/estadisticas.py` corre todos los días a las 7:00 a. m. de Lima 
 - `publicaciones.csv`: última foto de cada publicación (vistas, likes, comentarios, guardados, compartidos).
 - `ultimo.json`: resumen del día, filas para el panel (`panel_kpis`), errores y avisos.
 
-Marcas: `sc` SueldoClean, `ml` Meta Lab Ventas, `ql` Quarterline. Cuentas en `robot/cuentas_stats.json`.
+Marcas: `sc` SueldoClean, `ml` Meta Lab Ventas, `ql` Quarterline, `cl` Cierre Lab. Cuentas en `robot/cuentas_stats.json`.
 
 Secretos que usa (los pega Erik en Settings → Secrets → Actions): `IG_TOKEN_SUELDOCLEAN`, `IG_TOKEN_METALAB`, `IG_TOKEN_QUARTERLINE` (los mismos del robot de publicación) y `YT_API_KEY`. Sin ellos, el robot usa datos públicos.
 TikTok y Pinterest: solo datos públicos (seguidores, likes, número de publicaciones).
