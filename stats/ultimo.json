@@ -1,13 +1,36 @@
 {
  "fecha": "2026-12-10",
- "generado": "2026-12-10T09:45-05:00",
+ "generado": "2026-12-10T12:22-05:00",
  "panel_kpis": [
+  {
+   "id": "auto-2026-12-10-cl-yt",
+   "d": "2026-12-10",
+   "b": "cl",
+   "r": "yt",
+   "f": 0,
+   "p": 0,
+   "v": 0,
+   "c": "",
+   "auto": 1
+  },
+  {
+   "id": "auto-2026-12-10-ml-ig",
+   "d": "2026-12-10",
+   "b": "ml",
+   "r": "ig",
+   "f": 0,
+   "p": 1,
+   "v": 1,
+   "c": 0,
+   "auto": 1
+  },
   {
    "id": "auto-2026-12-10-ml-tt",
    "d": "2026-12-10",
    "b": "ml",
    "r": "tt",
    "f": 0,
+   "p": 0,
    "v": "",
    "c": "",
    "auto": 1
@@ -18,6 +41,7 @@
    "b": "ml",
    "r": "yt",
    "f": 0,
+   "p": 1,
    "v": 58,
    "c": "",
    "auto": 1
@@ -28,6 +52,7 @@
    "b": "ql",
    "r": "pin",
    "f": 0,
+   "p": 4,
    "v": "",
    "c": "",
    "auto": 1
@@ -38,7 +63,19 @@
    "b": "ql",
    "r": "yt",
    "f": 0,
+   "p": 1,
    "v": 1,
+   "c": "",
+   "auto": 1
+  },
+  {
+   "id": "auto-2026-12-10-sc-ig",
+   "d": "2026-12-10",
+   "b": "sc",
+   "r": "ig",
+   "f": 0,
+   "p": 1,
+   "v": 3,
    "c": "",
    "auto": 1
   },
@@ -48,6 +85,7 @@
    "b": "sc",
    "r": "tt",
    "f": 0,
+   "p": 1,
    "v": "",
    "c": "",
    "auto": 1
@@ -58,12 +96,109 @@
    "b": "sc",
    "r": "yt",
    "f": 0,
-   "v": 0,
+   "p": 1,
+   "v": 31,
    "c": "",
    "auto": 1
   }
  ],
  "metricas": [
+  {
+   "fecha": "2026-12-10",
+   "marca": "sc",
+   "red": "instagram",
+   "cuenta": "sueldoclean",
+   "metrica": "seguidores",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-10",
+   "marca": "sc",
+   "red": "instagram",
+   "cuenta": "sueldoclean",
+   "metrica": "publicaciones",
+   "valor": 1
+  },
+  {
+   "fecha": "2026-12-10",
+   "marca": "sc",
+   "red": "instagram",
+   "cuenta": "sueldoclean",
+   "metrica": "vistas_total",
+   "valor": 3
+  },
+  {
+   "fecha": "2026-12-10",
+   "marca": "ml",
+   "red": "instagram",
+   "cuenta": "metalabventas",
+   "metrica": "seguidores",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-10",
+   "marca": "ml",
+   "red": "instagram",
+   "cuenta": "metalabventas",
+   "metrica": "publicaciones",
+   "valor": 1
+  },
+  {
+   "fecha": "2026-12-10",
+   "marca": "ml",
+   "red": "instagram",
+   "cuenta": "metalabventas",
+   "metrica": "vistas_dia",
+   "valor": 1
+  },
+  {
+   "fecha": "2026-12-10",
+   "marca": "ml",
+   "red": "instagram",
+   "cuenta": "metalabventas",
+   "metrica": "alcance_dia",
+   "valor": 1
+  },
+  {
+   "fecha": "2026-12-10",
+   "marca": "ml",
+   "red": "instagram",
+   "cuenta": "metalabventas",
+   "metrica": "interacciones_dia",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-10",
+   "marca": "ml",
+   "red": "instagram",
+   "cuenta": "metalabventas",
+   "metrica": "cuentas_interactuaron_dia",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-10",
+   "marca": "ml",
+   "red": "instagram",
+   "cuenta": "metalabventas",
+   "metrica": "visitas_perfil_dia",
+   "valor": 1
+  },
+  {
+   "fecha": "2026-12-10",
+   "marca": "ml",
+   "red": "instagram",
+   "cuenta": "metalabventas",
+   "metrica": "clics_enlace_dia",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-10",
+   "marca": "ml",
+   "red": "instagram",
+   "cuenta": "metalabventas",
+   "metrica": "vistas_total",
+   "valor": 1
+  },
   {
    "fecha": "2026-12-10",
    "marca": "sc",
@@ -78,7 +213,7 @@
    "red": "youtube",
    "cuenta": "@SueldoClean",
    "metrica": "publicaciones",
-   "valor": 0
+   "valor": 1
   },
   {
    "fecha": "2026-12-10",
@@ -86,7 +221,7 @@
    "red": "youtube",
    "cuenta": "@SueldoClean",
    "metrica": "vistas_total",
-   "valor": 0
+   "valor": 31
   },
   {
    "fecha": "2026-12-10",
@@ -138,6 +273,30 @@
   },
   {
    "fecha": "2026-12-10",
+   "marca": "cl",
+   "red": "youtube",
+   "cuenta": "@cierrelab",
+   "metrica": "seguidores",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-10",
+   "marca": "cl",
+   "red": "youtube",
+   "cuenta": "@cierrelab",
+   "metrica": "publicaciones",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-10",
+   "marca": "cl",
+   "red": "youtube",
+   "cuenta": "@cierrelab",
+   "metrica": "vistas_total",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-10",
    "marca": "sc",
    "red": "tiktok",
    "cuenta": "sueldoclean",
@@ -198,16 +357,27 @@
    "red": "pinterest",
    "cuenta": "quarterlinehq",
    "metrica": "publicaciones",
-   "valor": 3
+   "valor": 4
   }
  ],
- "errores": [],
+ "errores": [
+  {
+   "marca": "cl",
+   "red": "tiktok",
+   "cuenta": "cierrelab",
+   "error": "perfil sin datos (statusCode 10221)"
+  }
+ ],
  "avisos": [
-  "Instagram @sueldoclean: falta el secreto IG_TOKEN_SUELDOCLEAN; solo datos públicos",
-  "Instagram @sueldoclean público no disponible: HTTP 429: ",
-  "Instagram @metalabventas: falta el secreto IG_TOKEN_METALAB; solo datos públicos",
-  "Instagram @metalabventas público no disponible: HTTP 429: ",
+  "Instagram @sueldoclean métrica views: HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthExcept",
+  "Instagram @sueldoclean métrica reach: HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthExcept",
+  "Instagram @sueldoclean métrica total_interactions: HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthExcept",
+  "Instagram @sueldoclean métrica accounts_engaged: HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthExcept",
+  "Instagram @sueldoclean métrica profile_views: HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthExcept",
+  "Instagram @sueldoclean métrica website_clicks: HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthExcept",
   "Instagram @quarterlinehq: falta el secreto IG_TOKEN_QUARTERLINE; solo datos públicos",
-  "Instagram @quarterlinehq público no disponible: HTTP 429: "
+  "Instagram @quarterlinehq público no disponible: HTTP 429: ",
+  "Instagram @cierrelab: falta el secreto IG_TOKEN_CIERRELAB; solo datos públicos",
+  "Instagram @cierrelab público no disponible: HTTP 429: "
  ]
 }
