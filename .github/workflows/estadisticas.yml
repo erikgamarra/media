@@ -3,9 +3,6 @@ on:
   schedule:
     - cron: "0 12 * * *"   # 7:00 a. m. de Lima, todos los días
   workflow_dispatch:
-  push:
-    branches: [claude/project-thread-mwq7kz]   # solo para probar antes del merge
-    paths: [robot/estadisticas.py, robot/cuentas_stats.json, .github/workflows/estadisticas.yml]
 permissions:
   contents: write
 concurrency:
