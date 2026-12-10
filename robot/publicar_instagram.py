@@ -8,7 +8,9 @@ from datetime import datetime, timedelta, timezone
 
 LIMA = timezone(timedelta(hours=-5))
 RAW = "https://raw.githubusercontent.com/erikgamarra/media/main/"
-API = "https://graph.instagram.com"
+API = "https://graph.facebook.com/v23.0"
+# Token de usuario del sistema (inicio de sesión unificado): se publica sobre el id de la cuenta de IG
+IG_IDS = {"METALAB": "17841422467115002", "SUELDOCLEAN": "17841454255372631"}
 COLA = os.path.join(os.path.dirname(__file__), "..", "cola.csv")
 
 
@@ -26,7 +28,7 @@ def call(method, path, params):
         raise RuntimeError(f"{e.code} {e.read().decode()[:300]}")
 
 
-def publicar(token, archivo, texto):
+def publicar(token, ig_id, archivo, texto):
     url = RAW + urllib.parse.quote(archivo)
     es_video = archivo.lower().endswith((".mp4", ".mov"))
     params = {"access_token": token, "caption": texto}
@@ -34,7 +36,7 @@ def publicar(token, archivo, texto):
         params.update(media_type="REELS", video_url=url, share_to_feed="true")
     else:
         params.update(image_url=url)
-    cont = call("POST", "me/media", params)["id"]
+    cont = call("POST", f"{ig_id}/media", params)["id"]
     for _ in range(60):  # hasta ~10 min
         st = call("GET", cont, {"fields": "status_code", "access_token": token}).get("status_code")
         if st == "FINISHED":
@@ -44,7 +46,7 @@ def publicar(token, archivo, texto):
         time.sleep(10)
     else:
         raise RuntimeError(f"contenedor {cont}: no terminó de procesar")
-    return call("POST", "me/media_publish", {"creation_id": cont, "access_token": token})["id"]
+    return call("POST", f"{ig_id}/media_publish", {"creation_id": cont, "access_token": token})["id"]
 
 
 def main():
@@ -59,12 +61,14 @@ def main():
         cuando = datetime.strptime(f"{fila['fecha']} {fila['hora']}", "%Y-%m-%d %H:%M").replace(tzinfo=LIMA)
         if cuando > ahora:
             continue
-        token = os.environ.get(f"IG_TOKEN_{fila['marca'].strip().upper()}")
-        if not token:
+        marca = fila['marca'].strip().upper()
+        token = os.environ.get(f"IG_TOKEN_{marca}")
+        ig_id = os.environ.get(f"IG_ID_{marca}") or IG_IDS.get(marca)
+        if not token or not ig_id:
             print(f"Sin token para {fila['marca']}; se salta {fila['archivo']}")
             continue
         try:
-            pid = publicar(token, fila["archivo"].strip(), fila["texto"])
+            pid = publicar(token, ig_id, fila["archivo"].strip(), fila["texto"])
             fila["estado"] = f"publicado:{pid}"
             print(f"OK {fila['marca']} {fila['archivo']} -> {pid}")
         except Exception as e:  # deja constancia y sigue con las demás
