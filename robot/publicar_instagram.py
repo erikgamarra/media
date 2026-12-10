@@ -1,6 +1,6 @@
 """Publica en Instagram las filas vencidas de cola.csv (red=instagram, estado=pendiente).
 
-Usa la API de Instagram con inicio de sesión de Instagram (graph.instagram.com).
+Usa la Graph API de Facebook con token de usuario del sistema (portafolio Mnetzar).
 Tokens por marca en variables de entorno: IG_TOKEN_SUELDOCLEAN, IG_TOKEN_METALAB, IG_TOKEN_QUARTERLINE.
 """
 import csv, json, os, sys, time, urllib.parse, urllib.request
@@ -49,7 +49,23 @@ def publicar(token, ig_id, archivo, texto):
     return call("POST", f"{ig_id}/media_publish", {"creation_id": cont, "access_token": token})["id"]
 
 
+def verificar():
+    """Muestra a qué cuenta llega cada token (sin imprimir el token)."""
+    for marca, ig_id in IG_IDS.items():
+        token = os.environ.get(f"IG_TOKEN_{marca}")
+        if not token:
+            print(f"[verificar] {marca}: sin token")
+            continue
+        try:
+            d = call("GET", os.environ.get(f"IG_ID_{marca}") or ig_id,
+                     {"fields": "username,media_count", "access_token": token})
+            print(f"[verificar] {marca}: OK @{d.get('username')} ({d.get('media_count')} publicaciones)")
+        except Exception as e:
+            print(f"[verificar] {marca}: ERROR {e}")
+
+
 def main():
+    verificar()
     ahora = datetime.now(LIMA)
     with open(COLA, newline="", encoding="utf-8") as f:
         filas = list(csv.DictReader(f))
