@@ -1,0 +1,168 @@
+{
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09T21:39-05:00",
+ "panel_kpis": [
+  {
+   "id": "auto-2026-12-09-ml-tt",
+   "d": "2026-12-09",
+   "b": "ml",
+   "r": "tt",
+   "f": 0,
+   "v": "",
+   "c": "",
+   "auto": 1
+  },
+  {
+   "id": "auto-2026-12-09-ml-yt",
+   "d": "2026-12-09",
+   "b": "ml",
+   "r": "yt",
+   "f": "",
+   "v": 0,
+   "c": "",
+   "auto": 1
+  },
+  {
+   "id": "auto-2026-12-09-ql-pin",
+   "d": "2026-12-09",
+   "b": "ql",
+   "r": "pin",
+   "f": 0,
+   "v": "",
+   "c": "",
+   "auto": 1
+  },
+  {
+   "id": "auto-2026-12-09-ql-yt",
+   "d": "2026-12-09",
+   "b": "ql",
+   "r": "yt",
+   "f": "",
+   "v": 1,
+   "c": "",
+   "auto": 1
+  },
+  {
+   "id": "auto-2026-12-09-sc-tt",
+   "d": "2026-12-09",
+   "b": "sc",
+   "r": "tt",
+   "f": 0,
+   "v": "",
+   "c": "",
+   "auto": 1
+  },
+  {
+   "id": "auto-2026-12-09-sc-yt",
+   "d": "2026-12-09",
+   "b": "sc",
+   "r": "yt",
+   "f": "",
+   "v": 0,
+   "c": "",
+   "auto": 1
+  }
+ ],
+ "metricas": [
+  {
+   "fecha": "2026-12-09",
+   "marca": "sc",
+   "red": "youtube",
+   "cuenta": "@SueldoClean",
+   "metrica": "vistas_ultimos_15",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-09",
+   "marca": "ml",
+   "red": "youtube",
+   "cuenta": "@MetaLabVentas",
+   "metrica": "vistas_ultimos_15",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-09",
+   "marca": "ql",
+   "red": "youtube",
+   "cuenta": "@quarterlinehq",
+   "metrica": "vistas_ultimos_15",
+   "valor": 1
+  },
+  {
+   "fecha": "2026-12-09",
+   "marca": "sc",
+   "red": "tiktok",
+   "cuenta": "sueldoclean",
+   "metrica": "seguidores",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-09",
+   "marca": "sc",
+   "red": "tiktok",
+   "cuenta": "sueldoclean",
+   "metrica": "likes_total",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-09",
+   "marca": "sc",
+   "red": "tiktok",
+   "cuenta": "sueldoclean",
+   "metrica": "publicaciones",
+   "valor": 1
+  },
+  {
+   "fecha": "2026-12-09",
+   "marca": "ml",
+   "red": "tiktok",
+   "cuenta": "metalabventas",
+   "metrica": "seguidores",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-09",
+   "marca": "ml",
+   "red": "tiktok",
+   "cuenta": "metalabventas",
+   "metrica": "likes_total",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-09",
+   "marca": "ml",
+   "red": "tiktok",
+   "cuenta": "metalabventas",
+   "metrica": "publicaciones",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-09",
+   "marca": "ql",
+   "red": "pinterest",
+   "cuenta": "quarterlinehq",
+   "metrica": "seguidores",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-09",
+   "marca": "ql",
+   "red": "pinterest",
+   "cuenta": "quarterlinehq",
+   "metrica": "publicaciones",
+   "valor": 3
+  }
+ ],
+ "errores": [],
+ "avisos": [
+  "Instagram @sueldoclean: falta el secreto IG_TOKEN_SUELDOCLEAN; solo datos públicos",
+  "Instagram @sueldoclean público no disponible: HTTP 429: ",
+  "Instagram @metalabventas: falta el secreto IG_TOKEN_METALAB; solo datos públicos",
+  "Instagram @metalabventas público no disponible: HTTP 429: ",
+  "Instagram @quarterlinehq: falta el secreto IG_TOKEN_QUARTERLINE; solo datos públicos",
+  "Instagram @quarterlinehq público no disponible: HTTP 429: ",
+  "YouTube @SueldoClean: falta el secreto YT_API_KEY; datos públicos aproximados",
+  "YouTube @MetaLabVentas: falta el secreto YT_API_KEY; datos públicos aproximados",
+  "YouTube @quarterlinehq: falta el secreto YT_API_KEY; datos públicos aproximados"
+ ]
+}
