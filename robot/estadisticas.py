@@ -323,7 +323,7 @@ def guarda():
     for (b, r), d in sorted(panel.items()):
         v = d.get("vistas_total", d.get("vistas_ultimos_15", d.get("vistas_mensuales", "")))
         filas.append({"id": f"auto-{hoy.isoformat()}-{b}-{r}", "d": hoy.isoformat(), "b": b, "r": r,
-                      "f": d.get("seguidores", ""), "v": v, "c": d.get("clics_enlace_dia", ""), "auto": 1})
+                      "f": d.get("seguidores", ""), "p": d.get("publicaciones", ""), "v": v, "c": d.get("clics_enlace_dia", ""), "auto": 1})
     resumen = {"fecha": hoy.isoformat(), "generado": datetime.now(LIMA).isoformat(timespec="minutes"),
                "panel_kpis": filas, "metricas": metricas, "errores": errores, "avisos": avisos}
     with open(os.path.join(STATS, "ultimo.json"), "w", encoding="utf-8") as f:

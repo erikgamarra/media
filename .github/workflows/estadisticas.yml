@@ -19,6 +19,8 @@ jobs:
           IG_TOKEN_SUELDOCLEAN: ${{ secrets.IG_TOKEN_SUELDOCLEAN || secrets.IG_TOKEN_METALAB }}  # el token del usuario del sistema mnetzar-robot sirve para ambas
           IG_TOKEN_METALAB: ${{ secrets.IG_TOKEN_METALAB }}
           IG_TOKEN_QUARTERLINE: ${{ secrets.IG_TOKEN_QUARTERLINE }}
+          IG_TOKEN_CIERRELAB: ${{ secrets.IG_TOKEN_CIERRELAB }}
+          IG_ID_CIERRELAB: ${{ secrets.IG_ID_CIERRELAB }}
           IG_ID_QUARTERLINE: ${{ secrets.IG_ID_QUARTERLINE }}
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
         run: python3 robot/estadisticas.py

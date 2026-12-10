@@ -1,5 +1,5 @@
 {
-  "_nota": "Cuentas que lee robot/estadisticas.py. marca: sc=SueldoClean, ml=Meta Lab Ventas, ql=Quarterline (mismos códigos del panel). ig_id: id de la cuenta de Instagram en la Graph API de Facebook (se puede sobrescribir con el secreto IG_ID_<MARCA>).",
+  "_nota": "Cuentas que lee robot/estadisticas.py. marca: sc=SueldoClean, ml=Meta Lab Ventas, ql=Quarterline, cl=Cierre Lab (mismos códigos del panel). ig_id: id de la cuenta de Instagram en la Graph API de Facebook (se puede sobrescribir con el secreto IG_ID_<MARCA>).",
   "instagram": [
     {
       "marca": "sc",
@@ -18,6 +18,12 @@
       "usuario": "quarterlinehq",
       "secreto": "IG_TOKEN_QUARTERLINE",
       "ig_id": ""
+    },
+    {
+      "marca": "cl",
+      "usuario": "cierrelab",
+      "secreto": "IG_TOKEN_CIERRELAB",
+      "ig_id": ""
     }
   ],
   "youtube": [
@@ -32,6 +38,10 @@
     {
       "marca": "ql",
       "handle": "@quarterlinehq"
+    },
+    {
+      "marca": "cl",
+      "handle": "@cierrelab"
     }
   ],
   "tiktok": [
@@ -42,6 +52,10 @@
     {
       "marca": "ml",
       "usuario": "metalabventas"
+    },
+    {
+      "marca": "cl",
+      "usuario": "cierrelab"
     }
   ],
   "pinterest": [
