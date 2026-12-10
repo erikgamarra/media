@@ -184,12 +184,14 @@ def youtube(c):
         st = ch["statistics"]
         if not st.get("hiddenSubscriberCount"):
             anota(marca, "youtube", handle, "seguidores", int(st.get("subscriberCount", 0)))
-        anota(marca, "youtube", handle, "vistas_total", int(st.get("viewCount", 0)))
         anota(marca, "youtube", handle, "publicaciones", int(st.get("videoCount", 0)))
-        uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
-        pl = http(f"{YT}/playlistItems?" + urllib.parse.urlencode(
-            {"part": "contentDetails", "playlistId": uploads, "maxResults": 50, "key": key}))
-        ids = [i["contentDetails"]["videoId"] for i in pl.get("items", [])]
+        vistas_canal, vistas_videos = int(st.get("viewCount", 0)), 0
+        ids = []
+        if int(st.get("videoCount", 0)) > 0:  # sin videos públicos la lista de subidas da 404
+            uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+            pl = http(f"{YT}/playlistItems?" + urllib.parse.urlencode(
+                {"part": "contentDetails", "playlistId": uploads, "maxResults": 50, "key": key}))
+            ids = [i["contentDetails"]["videoId"] for i in pl.get("items", [])]
         if ids:
             vs = http(f"{YT}/videos?" + urllib.parse.urlencode(
                 {"part": "snippet,statistics", "id": ",".join(ids), "key": key}))
@@ -201,6 +203,9 @@ def youtube(c):
                     "url": f"https://www.youtube.com/shorts/{v['id']}", "vistas": s.get("viewCount", ""),
                     "alcance": "", "likes": s.get("likeCount", ""), "comentarios": s.get("commentCount", ""),
                     "guardados": "", "compartidos": ""})
+                vistas_videos += int(s.get("viewCount", 0) or 0)
+        # el total del canal se actualiza con retraso; se usa el mayor de los dos
+        anota(marca, "youtube", handle, "vistas_total", max(vistas_canal, vistas_videos))
     except Exception as e:
         falla(marca, "youtube", handle, e)
         youtube_publico(c)
