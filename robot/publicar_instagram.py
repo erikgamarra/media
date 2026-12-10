@@ -28,8 +28,39 @@ def call(method, path, params):
         raise RuntimeError(f"{e.code} {e.read().decode()[:300]}")
 
 
+def _url(a):
+    a = a.strip()
+    return a if a.startswith("http") else RAW + urllib.parse.quote(a)
+
+
+def _esperar(cont, token):
+    for _ in range(60):  # hasta ~10 min
+        st = call("GET", cont, {"fields": "status_code", "access_token": token}).get("status_code")
+        if st == "FINISHED":
+            return
+        if st in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"contenedor {cont}: {st}")
+        time.sleep(10)
+    raise RuntimeError(f"contenedor {cont}: no terminó de procesar")
+
+
+def publicar_carrusel(token, ig_id, archivos, texto):
+    """archivos: 2-10 imágenes JPEG (rutas o URLs) separadas por |"""
+    hijos = []
+    for a in archivos:
+        h = call("POST", f"{ig_id}/media", {"access_token": token, "image_url": _url(a), "is_carousel_item": "true"})["id"]
+        _esperar(h, token)
+        hijos.append(h)
+    cont = call("POST", f"{ig_id}/media", {"access_token": token, "media_type": "CAROUSEL",
+                                           "children": ",".join(hijos), "caption": texto})["id"]
+    _esperar(cont, token)
+    return call("POST", f"{ig_id}/media_publish", {"creation_id": cont, "access_token": token})["id"]
+
+
 def publicar(token, ig_id, archivo, texto):
-    url = archivo if archivo.startswith("http") else RAW + urllib.parse.quote(archivo)
+    if "|" in archivo:
+        return publicar_carrusel(token, ig_id, [a for a in archivo.split("|") if a.strip()], texto)
+    url = _url(archivo)
     es_video = archivo.lower().endswith((".mp4", ".mov"))
     params = {"access_token": token, "caption": texto}
     if es_video:

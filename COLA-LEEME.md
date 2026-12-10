@@ -21,3 +21,6 @@ Notas (tanda del 2026-12-09):
 - En YouTube, `texto` = "Título | Descripción" (separados por " | ").
 - Textos completos por video: metalab/textos.json y sueldoclean/textos-15-26.json.
 - Meta Lab 01, 04 y 07 se rehicieron: el CTA ya no dice "plantilla en la bio", ahora lleva a fiverr.com/metalabventas.
+
+## Carruseles de Instagram (robot)
+En la columna `archivo`, pon de 2 a 10 imágenes separadas por `|` (rutas en main o URLs completas). Deben ser **JPEG** (la API de Instagram no acepta PNG). Ejemplo: `cierrelab/carruseles/d02/1.jpg|cierrelab/carruseles/d02/2.jpg`.
