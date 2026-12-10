@@ -1,9 +1,9 @@
-marca,red,cuenta,id,publicado,titulo,url,vistas,alcance,likes,comentarios,guardados,compartidos
-sc,youtube,@SueldoClean,b2yW6ZDC_Z0,2026-12-10,¿Cuánto te toca de grati? No es solo tu sueldo,https://www.youtube.com/shorts/b2yW6ZDC_Z0,201,,0,0,,
-sc,instagram,sueldoclean,18463780879193775,2026-12-10,¿Cuánto te toca de grati? No es solo tu sueldo 👇,https://www.instagram.com/reel/Dgv0S9PE7ck/,3,0,0,0,0,0
-ql,youtube,@quarterlinehq,9TgepDPKUpQ,2026-12-10,Your sales leaderboard is lying to you,https://www.youtube.com/shorts/9TgepDPKUpQ,1,,0,0,,
-ml,youtube,@MetaLabVentas,nauByKERJJk,2026-12-10,"""Lo voy a pensar"": 3 respuestas que sí funcionan #shorts",https://www.youtube.com/shorts/nauByKERJJk,58,,0,0,,
-ml,instagram,metalabventas,18120508601585034,2026-12-10,"Dos asesores vendieron casi lo mismo, pero con su meta y lo que queda del mes, uno no lleg",https://www.instagram.com/reel/DgxshppKCX6/,0,0,0,0,0,0
-ml,instagram,metalabventas,18190189723418309,2026-12-10,"Cuando el cliente dice ""lo voy a pensar"", no respondas ""ok"" 👇",https://www.instagram.com/reel/Dgv0WwHIQ9n/,1,1,0,0,0,0
-cl,instagram,cierrelab,17933213319180409,2026-12-10,Toda venta pasa por 4 etapas. ¿En cuál te trabas?,https://www.instagram.com/p/Dgx-guJmicj/,0,0,0,0,0,0
-cl,instagram,cierrelab,17918832576488769,2026-12-10,Toda venta pasa por 4 etapas. ¿En cuál te trabas?,https://www.instagram.com/reel/Dgxt9AkNPsf/,0,0,0,0,0,0
+marca,red,cuenta,id,publicado,tipo,titulo,url,vistas,alcance,likes,comentarios,guardados,compartidos
+sc,youtube,@SueldoClean,b2yW6ZDC_Z0,2026-12-10,short,¿Cuánto te toca de grati? No es solo tu sueldo,https://www.youtube.com/shorts/b2yW6ZDC_Z0,201,,0,0,,
+sc,instagram,sueldoclean,18463780879193775,2026-12-09,reel,¿Cuánto te toca de grati? No es solo tu sueldo 👇,https://www.instagram.com/reel/Dgv0S9PE7ck/,3,0,0,0,0,0
+ql,youtube,@quarterlinehq,9TgepDPKUpQ,2026-12-09,short,Your sales leaderboard is lying to you,https://www.youtube.com/shorts/9TgepDPKUpQ,1,,0,0,,
+ml,youtube,@MetaLabVentas,nauByKERJJk,2026-12-09,short,"""Lo voy a pensar"": 3 respuestas que sí funcionan #shorts",https://www.youtube.com/shorts/nauByKERJJk,58,,0,0,,
+ml,instagram,metalabventas,18120508601585034,2026-12-10,reel,"Dos asesores vendieron casi lo mismo, pero con su meta y lo que queda del mes, uno no lleg",https://www.instagram.com/reel/DgxshppKCX6/,0,0,0,0,0,0
+ml,instagram,metalabventas,18190189723418309,2026-12-09,reel,"Cuando el cliente dice ""lo voy a pensar"", no respondas ""ok"" 👇",https://www.instagram.com/reel/Dgv0WwHIQ9n/,1,1,0,0,0,0
+cl,instagram,cierrelab,17933213319180409,2026-12-10,carrusel,Toda venta pasa por 4 etapas. ¿En cuál te trabas?,https://www.instagram.com/p/Dgx-guJmicj/,0,0,0,0,0,0
+cl,instagram,cierrelab,17918832576488769,2026-12-10,reel,Toda venta pasa por 4 etapas. ¿En cuál te trabas?,https://www.instagram.com/reel/Dgxt9AkNPsf/,0,0,0,0,0,0
