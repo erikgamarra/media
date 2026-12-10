@@ -1,20 +1,53 @@
 {
-  "_nota": "Cuentas que lee robot/estadisticas.py. marca: sc=SueldoClean, ml=Meta Lab Ventas, ql=Quarterline (mismos códigos del panel).",
+  "_nota": "Cuentas que lee robot/estadisticas.py. marca: sc=SueldoClean, ml=Meta Lab Ventas, ql=Quarterline (mismos códigos del panel). ig_id: id de la cuenta de Instagram en la Graph API de Facebook (se puede sobrescribir con el secreto IG_ID_<MARCA>).",
   "instagram": [
-    {"marca": "sc", "usuario": "sueldoclean", "secreto": "IG_TOKEN_SUELDOCLEAN"},
-    {"marca": "ml", "usuario": "metalabventas", "secreto": "IG_TOKEN_METALAB"},
-    {"marca": "ql", "usuario": "quarterlinehq", "secreto": "IG_TOKEN_QUARTERLINE"}
+    {
+      "marca": "sc",
+      "usuario": "sueldoclean",
+      "secreto": "IG_TOKEN_SUELDOCLEAN",
+      "ig_id": "17841454255372631"
+    },
+    {
+      "marca": "ml",
+      "usuario": "metalabventas",
+      "secreto": "IG_TOKEN_METALAB",
+      "ig_id": "17841422467115002"
+    },
+    {
+      "marca": "ql",
+      "usuario": "quarterlinehq",
+      "secreto": "IG_TOKEN_QUARTERLINE",
+      "ig_id": ""
+    }
   ],
   "youtube": [
-    {"marca": "sc", "handle": "@SueldoClean"},
-    {"marca": "ml", "handle": "@MetaLabVentas"},
-    {"marca": "ql", "handle": "@quarterlinehq"}
+    {
+      "marca": "sc",
+      "handle": "@SueldoClean"
+    },
+    {
+      "marca": "ml",
+      "handle": "@MetaLabVentas"
+    },
+    {
+      "marca": "ql",
+      "handle": "@quarterlinehq"
+    }
   ],
   "tiktok": [
-    {"marca": "sc", "usuario": "sueldoclean"},
-    {"marca": "ml", "usuario": "metalabventas"}
+    {
+      "marca": "sc",
+      "usuario": "sueldoclean"
+    },
+    {
+      "marca": "ml",
+      "usuario": "metalabventas"
+    }
   ],
   "pinterest": [
-    {"marca": "ql", "usuario": "quarterlinehq"}
+    {
+      "marca": "ql",
+      "usuario": "quarterlinehq"
+    }
   ]
 }

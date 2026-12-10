@@ -19,6 +19,7 @@ jobs:
           IG_TOKEN_SUELDOCLEAN: ${{ secrets.IG_TOKEN_SUELDOCLEAN }}
           IG_TOKEN_METALAB: ${{ secrets.IG_TOKEN_METALAB }}
           IG_TOKEN_QUARTERLINE: ${{ secrets.IG_TOKEN_QUARTERLINE }}
+          IG_ID_QUARTERLINE: ${{ secrets.IG_ID_QUARTERLINE }}
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
         run: python3 robot/estadisticas.py
       - name: Guardar en stats/

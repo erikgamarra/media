@@ -1,7 +1,8 @@
 """Baja las estadísticas diarias de todas las marcas, sin la PC de Erik.
 
 Fuentes (cuentas en robot/cuentas_stats.json):
-  - Instagram: API de Instagram (graph.instagram.com) con los tokens IG_TOKEN_<MARCA>.
+  - Instagram: Graph API de Facebook (graph.facebook.com, inicio de sesión unificado) con los
+    tokens IG_TOKEN_<MARCA> y el id de cada cuenta (cuentas_stats.json o IG_ID_<MARCA>).
     Sin token, intenta el perfil público (solo seguidores).
   - YouTube: YouTube Data API v3 con la clave YT_API_KEY (seguidores, vistas, videos).
     Sin clave, usa la página pública y el feed RSS del canal.
@@ -76,7 +77,7 @@ def num(texto):
 
 
 # ---------------------------------------------------------------- Instagram
-IG = "https://graph.instagram.com/v22.0"
+IG = "https://graph.facebook.com/v23.0"
 
 
 def ig_get(path, token, **params):
@@ -87,11 +88,15 @@ def ig_get(path, token, **params):
 def instagram(c):
     marca, usuario = c["marca"], c["usuario"]
     token = os.environ.get(c["secreto"], "").strip()
+    ig_id = os.environ.get(c["secreto"].replace("TOKEN", "ID"), "").strip() or c.get("ig_id", "")
+    if token and not ig_id:
+        avisos.append(f"Instagram @{usuario}: falta su id de cuenta (IG_ID_...); solo datos públicos")
+        token = ""
     if not token:
         avisos.append(f"Instagram @{usuario}: falta el secreto {c['secreto']}; solo datos públicos")
         return instagram_publico(c)
     try:
-        me = ig_get("me", token, fields="user_id,username,followers_count,follows_count,media_count")
+        me = ig_get(ig_id, token, fields="username,followers_count,follows_count,media_count")
     except Exception as e:
         falla(marca, "instagram", usuario, e)
         return instagram_publico(c)
@@ -106,7 +111,7 @@ def instagram(c):
                "website_clicks": "clics_enlace_dia", "follows_and_unfollows": "seguidores_netos_dia"}
     for m, nombre in nombres.items():
         try:
-            r = ig_get("me/insights", token, metric=m, period="day", metric_type="total_value",
+            r = ig_get(f"{ig_id}/insights", token, metric=m, period="day", metric_type="total_value",
                        since=desde, until=hasta)
             for d in r.get("data", []):
                 tv = d.get("total_value", {})
@@ -120,7 +125,7 @@ def instagram(c):
     # Publicaciones (las 50 más recientes)
     total_vistas = 0
     try:
-        media = ig_get("me/media", token, limit=50,
+        media = ig_get(f"{ig_id}/media", token, limit=50,
                        fields="id,caption,media_type,media_product_type,timestamp,permalink,like_count,comments_count")
         for p in media.get("data", []):
             ins = {}
