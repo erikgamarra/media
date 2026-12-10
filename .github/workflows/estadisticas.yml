@@ -1,0 +1,35 @@
+name: Estadísticas diarias
+on:
+  schedule:
+    - cron: "0 12 * * *"   # 7:00 a. m. de Lima, todos los días
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-mwq7kz]   # solo para probar antes del merge
+    paths: [robot/estadisticas.py, robot/cuentas_stats.json, .github/workflows/estadisticas.yml]
+permissions:
+  contents: write
+concurrency:
+  group: estadisticas
+  cancel-in-progress: false
+jobs:
+  estadisticas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bajar estadísticas
+        env:
+          IG_TOKEN_SUELDOCLEAN: ${{ secrets.IG_TOKEN_SUELDOCLEAN }}
+          IG_TOKEN_METALAB: ${{ secrets.IG_TOKEN_METALAB }}
+          IG_TOKEN_QUARTERLINE: ${{ secrets.IG_TOKEN_QUARTERLINE }}
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        run: python3 robot/estadisticas.py
+      - name: Guardar en stats/
+        run: |
+          git config user.name "media-bot"
+          git config user.email "media-bot@users.noreply.github.com"
+          git add stats
+          if ! git diff --cached --quiet; then
+            git commit -m "Estadísticas $(TZ=America/Lima date +%F)"
+            for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
+          fi

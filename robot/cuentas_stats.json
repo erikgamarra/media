@@ -1,0 +1,20 @@
+{
+  "_nota": "Cuentas que lee robot/estadisticas.py. marca: sc=SueldoClean, ml=Meta Lab Ventas, ql=Quarterline (mismos códigos del panel).",
+  "instagram": [
+    {"marca": "sc", "usuario": "sueldoclean", "secreto": "IG_TOKEN_SUELDOCLEAN"},
+    {"marca": "ml", "usuario": "metalabventas", "secreto": "IG_TOKEN_METALAB"},
+    {"marca": "ql", "usuario": "quarterlinehq", "secreto": "IG_TOKEN_QUARTERLINE"}
+  ],
+  "youtube": [
+    {"marca": "sc", "handle": "@SueldoClean"},
+    {"marca": "ml", "handle": "@MetaLabVentas"},
+    {"marca": "ql", "handle": "@quarterlinehq"}
+  ],
+  "tiktok": [
+    {"marca": "sc", "usuario": "sueldoclean"},
+    {"marca": "ml", "usuario": "metalabventas"}
+  ],
+  "pinterest": [
+    {"marca": "ql", "usuario": "quarterlinehq"}
+  ]
+}
