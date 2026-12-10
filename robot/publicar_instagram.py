@@ -60,6 +60,10 @@ def verificar():
             d = call("GET", os.environ.get(f"IG_ID_{marca}") or ig_id,
                      {"fields": "username,media_count", "access_token": token})
             print(f"[verificar] {marca}: OK @{d.get('username')} ({d.get('media_count')} publicaciones)")
+            ult = call("GET", f"{os.environ.get(f'IG_ID_{marca}') or ig_id}/media",
+                       {"fields": "timestamp,media_product_type,caption", "limit": 3, "access_token": token})
+            for m in ult.get("data", []):
+                print(f"[verificar]   {m.get('timestamp')} {m.get('media_product_type')} {(m.get('caption') or '')[:50]!r}")
         except Exception as e:
             print(f"[verificar] {marca}: ERROR {e}")
 
