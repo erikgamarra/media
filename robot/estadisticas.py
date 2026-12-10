@@ -12,6 +12,8 @@ Fuentes (cuentas en robot/cuentas_stats.json):
 Salidas en stats/:
   diario.csv         una fila por fecha, marca, red y métrica (histórico; un rerun del día la reemplaza)
   publicaciones.csv  última foto de cada publicación (vistas, likes, comentarios...)
+  publicaciones_diario.csv  una foto por día de cada publicación (histórico; un rerun del día la reemplaza)
+  panel_pubs.json    la foto de hoy por publicación, lista para el mapa del panel (panel/pubs/dias/<fecha>)
   ultimo.json        resumen de hoy + filas listas para el panel (panel/kpis) + errores
 Nunca imprime tokens. Un error en una cuenta no detiene las demás.
 """
@@ -59,6 +61,25 @@ def anota(marca, red, cuenta, metrica, valor):
 def falla(marca, red, cuenta, e):
     errores.append({"marca": marca, "red": red, "cuenta": cuenta, "error": limpia(e)[:300]})
     print(f"ERROR {red} {cuenta}: {limpia(e)[:300]}")
+
+
+def fecha_lima(ts):
+    """'2026-12-10T00:43:00+0000' o '...Z' -> fecha en Lima ('2026-12-09')."""
+    if not ts:
+        return ""
+    try:
+        t = ts.replace("Z", "+00:00")
+        if re.search(r"[+-]\d{4}$", t):
+            t = t[:-2] + ":" + t[-2:]
+        return datetime.fromisoformat(t).astimezone(LIMA).date().isoformat()
+    except Exception:
+        return ts[:10]
+
+
+def tipo_ig(p):
+    if p.get("media_product_type") == "REELS":
+        return "reel"
+    return {"CAROUSEL_ALBUM": "carrusel", "IMAGE": "imagen", "VIDEO": "video"}.get(p.get("media_type"), "post")
 
 
 def num(texto):
@@ -142,7 +163,7 @@ def instagram(c):
             total_vistas += ins.get("views") or 0
             publicaciones.append({
                 "marca": marca, "red": "instagram", "cuenta": usuario, "id": p["id"],
-                "publicado": p.get("timestamp", "")[:10],
+                "publicado": fecha_lima(p.get("timestamp", "")), "tipo": tipo_ig(p),
                 "titulo": (p.get("caption") or "").split("\n")[0][:90],
                 "url": p.get("permalink", ""), "vistas": ins.get("views", ""),
                 "alcance": ins.get("reach", ""), "likes": p.get("like_count", ""),
@@ -199,7 +220,7 @@ def youtube(c):
                 s = v.get("statistics", {})
                 publicaciones.append({
                     "marca": marca, "red": "youtube", "cuenta": handle, "id": v["id"],
-                    "publicado": v["snippet"]["publishedAt"][:10], "titulo": v["snippet"]["title"][:90],
+                    "publicado": fecha_lima(v["snippet"]["publishedAt"]), "tipo": "short", "titulo": v["snippet"]["title"][:90],
                     "url": f"https://www.youtube.com/shorts/{v['id']}", "vistas": s.get("viewCount", ""),
                     "alcance": "", "likes": s.get("likeCount", ""), "comentarios": s.get("commentCount", ""),
                     "guardados": "", "compartidos": ""})
@@ -233,7 +254,7 @@ def youtube_publico(c):
             vid = e.findtext("yt:videoId", "", ns)
             publicaciones.append({
                 "marca": marca, "red": "youtube", "cuenta": handle, "id": vid,
-                "publicado": e.findtext("a:published", "", ns)[:10], "titulo": e.findtext("a:title", "", ns)[:90],
+                "publicado": fecha_lima(e.findtext("a:published", "", ns)), "tipo": "short", "titulo": e.findtext("a:title", "", ns)[:90],
                 "url": f"https://www.youtube.com/shorts/{vid}", "vistas": vistas, "alcance": "", "likes": "",
                 "comentarios": "", "guardados": "", "compartidos": ""})
         anota(marca, "youtube", handle, "vistas_ultimos_15", total)
@@ -307,12 +328,28 @@ def guarda():
         w.writeheader()
         w.writerows(previas + metricas)
 
-    campos_p = ["marca", "red", "cuenta", "id", "publicado", "titulo", "url", "vistas", "alcance",
+    campos_p = ["marca", "red", "cuenta", "id", "publicado", "tipo", "titulo", "url", "vistas", "alcance",
                 "likes", "comentarios", "guardados", "compartidos"]
+    orden = sorted(publicaciones, key=lambda p: (p["marca"], p["red"], p["publicado"]), reverse=True)
     with open(os.path.join(STATS, "publicaciones.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=campos_p)
         w.writeheader()
-        w.writerows(sorted(publicaciones, key=lambda p: (p["marca"], p["red"], p["publicado"]), reverse=True))
+        w.writerows(orden)
+
+    # Una foto por día de cada publicación: base del mapa diario del panel
+    ruta = os.path.join(STATS, "publicaciones_diario.csv")
+    previas = []
+    if os.path.exists(ruta):
+        with open(ruta, newline="", encoding="utf-8") as f:
+            previas = [r for r in csv.DictReader(f) if r["fecha"] != hoy.isoformat()]
+    with open(ruta, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=["fecha"] + campos_p)
+        w.writeheader()
+        w.writerows(previas + [dict(p, fecha=hoy.isoformat()) for p in orden])
+    with open(os.path.join(STATS, "panel_pubs.json"), "w", encoding="utf-8") as f:
+        json.dump({"fecha": hoy.isoformat(), "doc": f"panel/pubs/dias/{hoy.isoformat()}",
+                   "data": {"d": hoy.isoformat(), "items": [fila_mapa(p) for p in orden]}},
+                  f, ensure_ascii=False, indent=1)
 
     # Filas para el panel central (doc panel/kpis: f=seguidores, v=vistas, c=clics)
     panel = {}
@@ -328,6 +365,22 @@ def guarda():
                "panel_kpis": filas, "metricas": metricas, "errores": errores, "avisos": avisos}
     with open(os.path.join(STATS, "ultimo.json"), "w", encoding="utf-8") as f:
         json.dump(resumen, f, ensure_ascii=False, indent=1)
+
+
+def entero(x):
+    try:
+        return int(float(x))
+    except (TypeError, ValueError):
+        return ""
+
+
+def fila_mapa(p):
+    """Fila compacta para el panel: k=clave única, b=marca, r=red, t=tipo, ti=título, u=enlace,
+    pub=fecha de publicación, v=vistas, l=likes, cm=comentarios, g=guardados, sh=compartidos, al=alcance."""
+    return {"k": f"{RED_PANEL[p['red']]}:{p['id']}", "b": p["marca"], "r": RED_PANEL[p["red"]],
+            "t": p.get("tipo", ""), "ti": p.get("titulo", ""), "u": p.get("url", ""), "pub": p.get("publicado", ""),
+            "v": entero(p.get("vistas")), "l": entero(p.get("likes")), "cm": entero(p.get("comentarios")),
+            "g": entero(p.get("guardados")), "sh": entero(p.get("compartidos")), "al": entero(p.get("alcance"))}
 
 
 def main():
