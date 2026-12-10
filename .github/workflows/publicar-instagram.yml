@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Publicar filas vencidas
         env:
-          IG_TOKEN_SUELDOCLEAN: ${{ secrets.IG_TOKEN_SUELDOCLEAN }}
+          IG_TOKEN_SUELDOCLEAN: ${{ secrets.IG_TOKEN_SUELDOCLEAN || secrets.IG_TOKEN_METALAB }}  # el token del usuario del sistema mnetzar-robot sirve para ambas
           IG_TOKEN_METALAB: ${{ secrets.IG_TOKEN_METALAB }}
           IG_TOKEN_QUARTERLINE: ${{ secrets.IG_TOKEN_QUARTERLINE }}
         run: python3 robot/publicar_instagram.py
