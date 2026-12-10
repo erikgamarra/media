@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-10",
- "generado": "2026-12-10T09:44-05:00",
+ "generado": "2026-12-10T09:45-05:00",
  "panel_kpis": [
   {
    "id": "auto-2026-12-10-ml-tt",
@@ -18,7 +18,7 @@
    "b": "ml",
    "r": "yt",
    "f": 0,
-   "v": 0,
+   "v": 58,
    "c": "",
    "auto": 1
   },
@@ -38,7 +38,7 @@
    "b": "ql",
    "r": "yt",
    "f": 0,
-   "v": 0,
+   "v": 1,
    "c": "",
    "auto": 1
   },
@@ -77,14 +77,6 @@
    "marca": "sc",
    "red": "youtube",
    "cuenta": "@SueldoClean",
-   "metrica": "vistas_total",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-10",
-   "marca": "sc",
-   "red": "youtube",
-   "cuenta": "@SueldoClean",
    "metrica": "publicaciones",
    "valor": 0
   },
@@ -93,7 +85,7 @@
    "marca": "sc",
    "red": "youtube",
    "cuenta": "@SueldoClean",
-   "metrica": "vistas_ultimos_15",
+   "metrica": "vistas_total",
    "valor": 0
   },
   {
@@ -102,14 +94,6 @@
    "red": "youtube",
    "cuenta": "@MetaLabVentas",
    "metrica": "seguidores",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-10",
-   "marca": "ml",
-   "red": "youtube",
-   "cuenta": "@MetaLabVentas",
-   "metrica": "vistas_total",
    "valor": 0
   },
   {
@@ -122,6 +106,14 @@
   },
   {
    "fecha": "2026-12-10",
+   "marca": "ml",
+   "red": "youtube",
+   "cuenta": "@MetaLabVentas",
+   "metrica": "vistas_total",
+   "valor": 58
+  },
+  {
+   "fecha": "2026-12-10",
    "marca": "ql",
    "red": "youtube",
    "cuenta": "@quarterlinehq",
@@ -133,15 +125,15 @@
    "marca": "ql",
    "red": "youtube",
    "cuenta": "@quarterlinehq",
-   "metrica": "vistas_total",
-   "valor": 0
+   "metrica": "publicaciones",
+   "valor": 1
   },
   {
    "fecha": "2026-12-10",
    "marca": "ql",
    "red": "youtube",
    "cuenta": "@quarterlinehq",
-   "metrica": "publicaciones",
+   "metrica": "vistas_total",
    "valor": 1
   },
   {
@@ -209,14 +201,7 @@
    "valor": 3
   }
  ],
- "errores": [
-  {
-   "marca": "sc",
-   "red": "youtube",
-   "cuenta": "@SueldoClean",
-   "error": "HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The playlist identified with the request's \\u003ccode\\u003eplaylistId\\u003c/code\\u003e parameter cannot be found.\",\n    \"errors\": [\n      {\n        \"message\": \"The playlist identified with the request's \\u003ccode\\u003eplaylistId\\u003c/code\\u"
-  }
- ],
+ "errores": [],
  "avisos": [
   "Instagram @sueldoclean: falta el secreto IG_TOKEN_SUELDOCLEAN; solo datos públicos",
   "Instagram @sueldoclean público no disponible: HTTP 429: ",
