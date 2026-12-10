@@ -10,7 +10,7 @@ LIMA = timezone(timedelta(hours=-5))
 RAW = "https://raw.githubusercontent.com/erikgamarra/media/main/"
 API = "https://graph.facebook.com/v23.0"
 # Token de usuario del sistema (inicio de sesión unificado): se publica sobre el id de la cuenta de IG
-IG_IDS = {"METALAB": "17841422467115002", "SUELDOCLEAN": "17841454255372631"}
+IG_IDS = {"METALAB": "17841422467115002", "SUELDOCLEAN": "17841454255372631", "CIERRELAB": "17841461152931861"}
 COLA = os.path.join(os.path.dirname(__file__), "..", "cola.csv")
 
 
@@ -29,7 +29,7 @@ def call(method, path, params):
 
 
 def publicar(token, ig_id, archivo, texto):
-    url = RAW + urllib.parse.quote(archivo)
+    url = archivo if archivo.startswith("http") else RAW + urllib.parse.quote(archivo)
     es_video = archivo.lower().endswith((".mp4", ".mov"))
     params = {"access_token": token, "caption": texto}
     if es_video:
