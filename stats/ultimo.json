@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-10",
- "generado": "2026-12-10T17:12-05:00",
+ "generado": "2026-12-10T23:55-05:00",
  "panel_kpis": [
   {
    "id": "auto-2026-12-10-cl-ig",
@@ -30,7 +30,7 @@
    "b": "ml",
    "r": "ig",
    "f": 0,
-   "p": 2,
+   "p": 3,
    "v": 1,
    "c": 0,
    "auto": 1
@@ -52,8 +52,8 @@
    "b": "ml",
    "r": "yt",
    "f": 0,
-   "p": 1,
-   "v": 58,
+   "p": 2,
+   "v": 70,
    "c": "",
    "auto": 1
   },
@@ -63,7 +63,7 @@
    "b": "ql",
    "r": "pin",
    "f": 0,
-   "p": 4,
+   "p": 6,
    "v": "",
    "c": "",
    "auto": 1
@@ -74,8 +74,8 @@
    "b": "ql",
    "r": "yt",
    "f": 0,
-   "p": 1,
-   "v": 1,
+   "p": 2,
+   "v": 7,
    "c": "",
    "auto": 1
   },
@@ -85,7 +85,7 @@
    "b": "sc",
    "r": "ig",
    "f": 0,
-   "p": 1,
+   "p": 2,
    "v": 3,
    "c": "",
    "auto": 1
@@ -107,8 +107,8 @@
    "b": "sc",
    "r": "yt",
    "f": 0,
-   "p": 1,
-   "v": 201,
+   "p": 3,
+   "v": 630,
    "c": "",
    "auto": 1
   }
@@ -128,7 +128,7 @@
    "red": "instagram",
    "cuenta": "sueldoclean",
    "metrica": "publicaciones",
-   "valor": 1
+   "valor": 2
   },
   {
    "fecha": "2026-12-10",
@@ -152,7 +152,7 @@
    "red": "instagram",
    "cuenta": "metalabventas",
    "metrica": "publicaciones",
-   "valor": 2
+   "valor": 3
   },
   {
    "fecha": "2026-12-10",
@@ -296,7 +296,7 @@
    "red": "youtube",
    "cuenta": "@SueldoClean",
    "metrica": "publicaciones",
-   "valor": 1
+   "valor": 3
   },
   {
    "fecha": "2026-12-10",
@@ -304,7 +304,7 @@
    "red": "youtube",
    "cuenta": "@SueldoClean",
    "metrica": "vistas_total",
-   "valor": 201
+   "valor": 630
   },
   {
    "fecha": "2026-12-10",
@@ -320,7 +320,7 @@
    "red": "youtube",
    "cuenta": "@MetaLabVentas",
    "metrica": "publicaciones",
-   "valor": 1
+   "valor": 2
   },
   {
    "fecha": "2026-12-10",
@@ -328,7 +328,7 @@
    "red": "youtube",
    "cuenta": "@MetaLabVentas",
    "metrica": "vistas_total",
-   "valor": 58
+   "valor": 70
   },
   {
    "fecha": "2026-12-10",
@@ -344,7 +344,7 @@
    "red": "youtube",
    "cuenta": "@quarterlinehq",
    "metrica": "publicaciones",
-   "valor": 1
+   "valor": 2
   },
   {
    "fecha": "2026-12-10",
@@ -352,7 +352,7 @@
    "red": "youtube",
    "cuenta": "@quarterlinehq",
    "metrica": "vistas_total",
-   "valor": 1
+   "valor": 7
   },
   {
    "fecha": "2026-12-10",
@@ -440,7 +440,7 @@
    "red": "pinterest",
    "cuenta": "quarterlinehq",
    "metrica": "publicaciones",
-   "valor": 4
+   "valor": 6
   }
  ],
  "errores": [
