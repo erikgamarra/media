@@ -20,6 +20,12 @@ jobs:
           IG_TOKEN_CIERRELAB: ${{ secrets.IG_TOKEN_CIERRELAB || secrets.IG_TOKEN_METALAB }}
           IG_TOKEN_QUARTERLINE: ${{ secrets.IG_TOKEN_QUARTERLINE }}
         run: python3 robot/publicar_instagram.py
+      - name: Programar TikTok, YouTube y Pinterest en Upload-Post
+        continue-on-error: true
+        env:
+          UPLOADPOST_API_KEY: ${{ secrets.UPLOADPOST_API_KEY }}
+          UP_PINTEREST_BOARD_QUARTERLINE: ${{ secrets.UP_PINTEREST_BOARD_QUARTERLINE }}
+        run: python3 robot/programar_uploadpost.py
       - name: Guardar estado en cola.csv
         run: |
           if ! git diff --quiet cola.csv; then

@@ -24,3 +24,9 @@ Notas (tanda del 2026-12-09):
 
 ## Carruseles de Instagram (robot)
 En la columna `archivo`, pon de 2 a 10 imágenes separadas por `|` (rutas en main o URLs completas). Deben ser **JPEG** (la API de Instagram no acepta PNG). Ejemplo: `cierrelab/carruseles/d02/1.jpg|cierrelab/carruseles/d02/2.jpg`.
+
+## TikTok, YouTube y Pinterest sin PC (Upload-Post)
+`robot/programar_uploadpost.py` corre en el mismo workflow y programa en upload-post.com las filas `tiktok`, `youtube` y `pinterest`
+(`pendiente` o `requiere-erik`) de hoy a 14 días, con hora exacta (`scheduled_date`, zona Lima). Deja `programado-up:<id>`.
+Necesita el secreto `UPLOADPOST_API_KEY`; sin él solo hace prueba en seco. Perfil por marca = nombre de la marca
+(o `UP_USER_<MARCA>`). Pinterest necesita `UP_PINTEREST_BOARD_<MARCA>`. YouTube: `texto` = "Título | Descripción".
