@@ -1,43 +1,43 @@
 {
- "fecha": "2026-12-11",
- "generado": "2026-12-11T23:40-05:00",
+ "fecha": "2026-12-12",
+ "generado": "2026-12-12T22:26-05:00",
  "panel_kpis": [
   {
-   "id": "auto-2026-12-11-cl-ig",
-   "d": "2026-12-11",
+   "id": "auto-2026-12-12-cl-ig",
+   "d": "2026-12-12",
    "b": "cl",
    "r": "ig",
    "f": 0,
-   "p": 3,
-   "v": 0,
+   "p": 4,
+   "v": 2,
    "c": 0,
    "auto": 1
   },
   {
-   "id": "auto-2026-12-11-cl-yt",
-   "d": "2026-12-11",
+   "id": "auto-2026-12-12-cl-yt",
+   "d": "2026-12-12",
    "b": "cl",
    "r": "yt",
    "f": 0,
-   "p": 2,
-   "v": 136,
+   "p": 3,
+   "v": 197,
    "c": "",
    "auto": 1
   },
   {
-   "id": "auto-2026-12-11-ml-ig",
-   "d": "2026-12-11",
+   "id": "auto-2026-12-12-ml-ig",
+   "d": "2026-12-12",
    "b": "ml",
    "r": "ig",
    "f": 0,
-   "p": 4,
-   "v": 1,
+   "p": 5,
+   "v": 3,
    "c": 0,
    "auto": 1
   },
   {
-   "id": "auto-2026-12-11-ml-tt",
-   "d": "2026-12-11",
+   "id": "auto-2026-12-12-ml-tt",
+   "d": "2026-12-12",
    "b": "ml",
    "r": "tt",
    "f": 0,
@@ -47,52 +47,52 @@
    "auto": 1
   },
   {
-   "id": "auto-2026-12-11-ml-yt",
-   "d": "2026-12-11",
+   "id": "auto-2026-12-12-ml-yt",
+   "d": "2026-12-12",
    "b": "ml",
    "r": "yt",
    "f": 0,
-   "p": 3,
-   "v": 152,
+   "p": 4,
+   "v": 150,
    "c": "",
    "auto": 1
   },
   {
-   "id": "auto-2026-12-11-ql-pin",
-   "d": "2026-12-11",
+   "id": "auto-2026-12-12-ql-pin",
+   "d": "2026-12-12",
    "b": "ql",
    "r": "pin",
    "f": 0,
-   "p": 9,
+   "p": 12,
    "v": "",
    "c": "",
    "auto": 1
   },
   {
-   "id": "auto-2026-12-11-ql-yt",
-   "d": "2026-12-11",
+   "id": "auto-2026-12-12-ql-yt",
+   "d": "2026-12-12",
    "b": "ql",
    "r": "yt",
    "f": 0,
-   "p": 3,
-   "v": 7,
+   "p": 4,
+   "v": 31,
    "c": "",
    "auto": 1
   },
   {
-   "id": "auto-2026-12-11-sc-ig",
-   "d": "2026-12-11",
+   "id": "auto-2026-12-12-sc-ig",
+   "d": "2026-12-12",
    "b": "sc",
    "r": "ig",
    "f": 0,
-   "p": 3,
-   "v": 5,
+   "p": 4,
+   "v": 19,
    "c": "",
    "auto": 1
   },
   {
-   "id": "auto-2026-12-11-sc-tt",
-   "d": "2026-12-11",
+   "id": "auto-2026-12-12-sc-tt",
+   "d": "2026-12-12",
    "b": "sc",
    "r": "tt",
    "f": 0,
@@ -102,20 +102,20 @@
    "auto": 1
   },
   {
-   "id": "auto-2026-12-11-sc-yt",
-   "d": "2026-12-11",
+   "id": "auto-2026-12-12-sc-yt",
+   "d": "2026-12-12",
    "b": "sc",
    "r": "yt",
    "f": 0,
-   "p": 5,
-   "v": 1012,
+   "p": 7,
+   "v": 1421,
    "c": "",
    "auto": 1
   }
  ],
  "metricas": [
   {
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "marca": "sc",
    "red": "instagram",
    "cuenta": "sueldoclean",
@@ -123,191 +123,191 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "marca": "sc",
    "red": "instagram",
    "cuenta": "sueldoclean",
-   "metrica": "publicaciones",
-   "valor": 3
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "sc",
-   "red": "instagram",
-   "cuenta": "sueldoclean",
-   "metrica": "vistas_total",
-   "valor": 5
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "ml",
-   "red": "instagram",
-   "cuenta": "metalabventas",
-   "metrica": "seguidores",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "ml",
-   "red": "instagram",
-   "cuenta": "metalabventas",
    "metrica": "publicaciones",
    "valor": 4
   },
   {
-   "fecha": "2026-12-11",
-   "marca": "ml",
+   "fecha": "2026-12-12",
+   "marca": "sc",
    "red": "instagram",
-   "cuenta": "metalabventas",
-   "metrica": "vistas_dia",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "ml",
-   "red": "instagram",
-   "cuenta": "metalabventas",
-   "metrica": "alcance_dia",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "ml",
-   "red": "instagram",
-   "cuenta": "metalabventas",
-   "metrica": "interacciones_dia",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "ml",
-   "red": "instagram",
-   "cuenta": "metalabventas",
-   "metrica": "cuentas_interactuaron_dia",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "ml",
-   "red": "instagram",
-   "cuenta": "metalabventas",
-   "metrica": "visitas_perfil_dia",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "ml",
-   "red": "instagram",
-   "cuenta": "metalabventas",
-   "metrica": "clics_enlace_dia",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "ml",
-   "red": "instagram",
-   "cuenta": "metalabventas",
+   "cuenta": "sueldoclean",
    "metrica": "vistas_total",
-   "valor": 1
+   "valor": 19
   },
   {
-   "fecha": "2026-12-11",
-   "marca": "cl",
+   "fecha": "2026-12-12",
+   "marca": "ml",
    "red": "instagram",
-   "cuenta": "cierrelab",
+   "cuenta": "metalabventas",
    "metrica": "seguidores",
    "valor": 0
   },
   {
-   "fecha": "2026-12-11",
-   "marca": "cl",
+   "fecha": "2026-12-12",
+   "marca": "ml",
    "red": "instagram",
-   "cuenta": "cierrelab",
-   "metrica": "publicaciones",
-   "valor": 3
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "cl",
-   "red": "instagram",
-   "cuenta": "cierrelab",
-   "metrica": "vistas_dia",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "cl",
-   "red": "instagram",
-   "cuenta": "cierrelab",
-   "metrica": "alcance_dia",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "cl",
-   "red": "instagram",
-   "cuenta": "cierrelab",
-   "metrica": "interacciones_dia",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "cl",
-   "red": "instagram",
-   "cuenta": "cierrelab",
-   "metrica": "cuentas_interactuaron_dia",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "cl",
-   "red": "instagram",
-   "cuenta": "cierrelab",
-   "metrica": "visitas_perfil_dia",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "cl",
-   "red": "instagram",
-   "cuenta": "cierrelab",
-   "metrica": "clics_enlace_dia",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "cl",
-   "red": "instagram",
-   "cuenta": "cierrelab",
-   "metrica": "vistas_total",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "sc",
-   "red": "youtube",
-   "cuenta": "@SueldoClean",
-   "metrica": "seguidores",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "sc",
-   "red": "youtube",
-   "cuenta": "@SueldoClean",
+   "cuenta": "metalabventas",
    "metrica": "publicaciones",
    "valor": 5
   },
   {
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
+   "marca": "ml",
+   "red": "instagram",
+   "cuenta": "metalabventas",
+   "metrica": "vistas_dia",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "ml",
+   "red": "instagram",
+   "cuenta": "metalabventas",
+   "metrica": "alcance_dia",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "ml",
+   "red": "instagram",
+   "cuenta": "metalabventas",
+   "metrica": "interacciones_dia",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "ml",
+   "red": "instagram",
+   "cuenta": "metalabventas",
+   "metrica": "cuentas_interactuaron_dia",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "ml",
+   "red": "instagram",
+   "cuenta": "metalabventas",
+   "metrica": "visitas_perfil_dia",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "ml",
+   "red": "instagram",
+   "cuenta": "metalabventas",
+   "metrica": "clics_enlace_dia",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "ml",
+   "red": "instagram",
+   "cuenta": "metalabventas",
+   "metrica": "vistas_total",
+   "valor": 3
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "cl",
+   "red": "instagram",
+   "cuenta": "cierrelab",
+   "metrica": "seguidores",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "cl",
+   "red": "instagram",
+   "cuenta": "cierrelab",
+   "metrica": "publicaciones",
+   "valor": 4
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "cl",
+   "red": "instagram",
+   "cuenta": "cierrelab",
+   "metrica": "vistas_dia",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "cl",
+   "red": "instagram",
+   "cuenta": "cierrelab",
+   "metrica": "alcance_dia",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "cl",
+   "red": "instagram",
+   "cuenta": "cierrelab",
+   "metrica": "interacciones_dia",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "cl",
+   "red": "instagram",
+   "cuenta": "cierrelab",
+   "metrica": "cuentas_interactuaron_dia",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "cl",
+   "red": "instagram",
+   "cuenta": "cierrelab",
+   "metrica": "visitas_perfil_dia",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "cl",
+   "red": "instagram",
+   "cuenta": "cierrelab",
+   "metrica": "clics_enlace_dia",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "cl",
+   "red": "instagram",
+   "cuenta": "cierrelab",
+   "metrica": "vistas_total",
+   "valor": 2
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "sc",
+   "red": "youtube",
+   "cuenta": "@SueldoClean",
+   "metrica": "seguidores",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "sc",
+   "red": "youtube",
+   "cuenta": "@SueldoClean",
+   "metrica": "publicaciones",
+   "valor": 7
+  },
+  {
+   "fecha": "2026-12-12",
    "marca": "sc",
    "red": "youtube",
    "cuenta": "@SueldoClean",
    "metrica": "vistas_total",
-   "valor": 1012
+   "valor": 1421
   },
   {
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "marca": "ml",
    "red": "youtube",
    "cuenta": "@MetaLabVentas",
@@ -315,71 +315,71 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "marca": "ml",
    "red": "youtube",
    "cuenta": "@MetaLabVentas",
+   "metrica": "publicaciones",
+   "valor": 4
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "ml",
+   "red": "youtube",
+   "cuenta": "@MetaLabVentas",
+   "metrica": "vistas_total",
+   "valor": 150
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "ql",
+   "red": "youtube",
+   "cuenta": "@quarterlinehq",
+   "metrica": "seguidores",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "ql",
+   "red": "youtube",
+   "cuenta": "@quarterlinehq",
+   "metrica": "publicaciones",
+   "valor": 4
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "ql",
+   "red": "youtube",
+   "cuenta": "@quarterlinehq",
+   "metrica": "vistas_total",
+   "valor": 31
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "cl",
+   "red": "youtube",
+   "cuenta": "@cierrelab",
+   "metrica": "seguidores",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-12",
+   "marca": "cl",
+   "red": "youtube",
+   "cuenta": "@cierrelab",
    "metrica": "publicaciones",
    "valor": 3
   },
   {
-   "fecha": "2026-12-11",
-   "marca": "ml",
-   "red": "youtube",
-   "cuenta": "@MetaLabVentas",
-   "metrica": "vistas_total",
-   "valor": 152
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "ql",
-   "red": "youtube",
-   "cuenta": "@quarterlinehq",
-   "metrica": "seguidores",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "ql",
-   "red": "youtube",
-   "cuenta": "@quarterlinehq",
-   "metrica": "publicaciones",
-   "valor": 3
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "ql",
-   "red": "youtube",
-   "cuenta": "@quarterlinehq",
-   "metrica": "vistas_total",
-   "valor": 7
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "cl",
-   "red": "youtube",
-   "cuenta": "@cierrelab",
-   "metrica": "seguidores",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "marca": "cl",
-   "red": "youtube",
-   "cuenta": "@cierrelab",
-   "metrica": "publicaciones",
-   "valor": 2
-  },
-  {
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "marca": "cl",
    "red": "youtube",
    "cuenta": "@cierrelab",
    "metrica": "vistas_total",
-   "valor": 136
+   "valor": 197
   },
   {
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "marca": "sc",
    "red": "tiktok",
    "cuenta": "sueldoclean",
@@ -387,7 +387,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "marca": "sc",
    "red": "tiktok",
    "cuenta": "sueldoclean",
@@ -395,7 +395,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "marca": "sc",
    "red": "tiktok",
    "cuenta": "sueldoclean",
@@ -403,7 +403,7 @@
    "valor": 2
   },
   {
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "marca": "ml",
    "red": "tiktok",
    "cuenta": "metalabventas",
@@ -411,7 +411,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "marca": "ml",
    "red": "tiktok",
    "cuenta": "metalabventas",
@@ -419,7 +419,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "marca": "ml",
    "red": "tiktok",
    "cuenta": "metalabventas",
@@ -427,7 +427,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "marca": "ql",
    "red": "pinterest",
    "cuenta": "quarterlinehq",
@@ -435,12 +435,12 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "marca": "ql",
    "red": "pinterest",
    "cuenta": "quarterlinehq",
    "metrica": "publicaciones",
-   "valor": 9
+   "valor": 12
   }
  ],
  "errores": [
