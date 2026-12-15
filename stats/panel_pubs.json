@@ -1,9 +1,24 @@
 {
- "fecha": "2026-12-13",
- "doc": "panel/pubs/dias/2026-12-13",
+ "fecha": "2026-12-15",
+ "doc": "panel/pubs/dias/2026-12-15",
  "data": {
-  "d": "2026-12-13",
+  "d": "2026-12-15",
   "items": [
+   {
+    "k": "yt:4uRGsNXxTLE",
+    "b": "sc",
+    "r": "yt",
+    "t": "short",
+    "ti": "Calcula tu CTS en 10 segundos",
+    "u": "https://www.youtube.com/shorts/4uRGsNXxTLE",
+    "pub": "2026-12-14",
+    "v": 216,
+    "l": 2,
+    "cm": 0,
+    "g": "",
+    "sh": "",
+    "al": ""
+   },
    {
     "k": "yt:x5CLFfy0axI",
     "b": "sc",
@@ -12,7 +27,7 @@
     "ti": "S/ 200 o S/ 300: la diferencia son S/ 1.700",
     "u": "https://www.youtube.com/shorts/x5CLFfy0axI",
     "pub": "2026-12-13",
-    "v": 197,
+    "v": 198,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -57,7 +72,7 @@
     "ti": "La última CTS que puedes sacar completa",
     "u": "https://www.youtube.com/shorts/8pnhVAe-XWA",
     "pub": "2026-12-11",
-    "v": 185,
+    "v": 187,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -72,7 +87,7 @@
     "ti": "¿Entraste a trabajar este año? Así se calcula tu grati",
     "u": "https://www.youtube.com/shorts/SKlpEZGWjAk",
     "pub": "2026-12-11",
-    "v": 239,
+    "v": 245,
     "l": 1,
     "cm": 0,
     "g": "",
@@ -125,6 +140,21 @@
     "al": ""
    },
    {
+    "k": "ig:18136963708861270",
+    "b": "sc",
+    "r": "ig",
+    "t": "reel",
+    "ti": "Calcula tu CTS en 10 segundos 👇",
+    "u": "https://www.instagram.com/reel/Dg8sSvaCS0Z/",
+    "pub": "2026-12-14",
+    "v": 0,
+    "l": 0,
+    "cm": 0,
+    "g": 0,
+    "sh": 0,
+    "al": 0
+   },
+   {
     "k": "ig:17887894215528290",
     "b": "sc",
     "r": "ig",
@@ -132,7 +162,7 @@
     "ti": "S/ 200 o S/ 300: la diferencia son S/ 1.700 👇",
     "u": "https://www.instagram.com/reel/Dg6HcLijOUZ/",
     "pub": "2026-12-13",
-    "v": 1,
+    "v": 54,
     "l": 0,
     "cm": 0,
     "g": 0,
@@ -200,6 +230,21 @@
     "al": 0
    },
    {
+    "k": "yt:-Izto2n_RgI",
+    "b": "ql",
+    "r": "yt",
+    "t": "short",
+    "ti": "Revenue is not profit: what did you really keep?",
+    "u": "https://www.youtube.com/shorts/-Izto2n_RgI",
+    "pub": "2026-12-14",
+    "v": 8,
+    "l": 0,
+    "cm": 0,
+    "g": "",
+    "sh": "",
+    "al": ""
+   },
+   {
     "k": "yt:JzK7P0AMDXc",
     "b": "ql",
     "r": "yt",
@@ -207,7 +252,7 @@
     "ti": "The text message that revives a cold lead",
     "u": "https://www.youtube.com/shorts/JzK7P0AMDXc",
     "pub": "2026-12-13",
-    "v": 0,
+    "v": 3,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -275,6 +320,21 @@
     "al": ""
    },
    {
+    "k": "yt:1n_m2433kyQ",
+    "b": "ml",
+    "r": "yt",
+    "t": "short",
+    "ti": "¿Cuánto le falta a cada asesor?",
+    "u": "https://www.youtube.com/shorts/1n_m2433kyQ",
+    "pub": "2026-12-14",
+    "v": 46,
+    "l": 0,
+    "cm": 0,
+    "g": "",
+    "sh": "",
+    "al": ""
+   },
+   {
     "k": "yt:_iVAZIVo0V0",
     "b": "ml",
     "r": "yt",
@@ -297,7 +357,7 @@
     "ti": "3 prompts que todo jefe de ventas debería guardar #shorts",
     "u": "https://www.youtube.com/shorts/VjeyaNZ9JeA",
     "pub": "2026-12-12",
-    "v": 0,
+    "v": 39,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -350,6 +410,21 @@
     "al": ""
    },
    {
+    "k": "ig:18094216520702563",
+    "b": "ml",
+    "r": "ig",
+    "t": "reel",
+    "ti": "Lo que falta y el ritmo diario de cada asesor, al instante. Registras una venta y el ranki",
+    "u": "https://www.instagram.com/reel/Dg9Y93hB6fx/",
+    "pub": "2026-12-15",
+    "v": 1,
+    "l": 0,
+    "cm": 0,
+    "g": 0,
+    "sh": 0,
+    "al": 1
+   },
+   {
     "k": "ig:17917162269563606",
     "b": "ml",
     "r": "ig",
@@ -362,7 +437,7 @@
     "cm": 0,
     "g": 1,
     "sh": 0,
-    "al": 10
+    "al": 11
    },
    {
     "k": "ig:18135014692826708",
@@ -425,6 +500,21 @@
     "al": 1
    },
    {
+    "k": "yt:cf3kLal4aSs",
+    "b": "cl",
+    "r": "yt",
+    "t": "short",
+    "ti": "“Lo voy a pensar” no es un no | N2 Intermedio #shorts",
+    "u": "https://www.youtube.com/shorts/cf3kLal4aSs",
+    "pub": "2026-12-14",
+    "v": 0,
+    "l": 0,
+    "cm": 0,
+    "g": "",
+    "sh": "",
+    "al": ""
+   },
+   {
     "k": "yt:1JubyN3dlXo",
     "b": "cl",
     "r": "yt",
@@ -432,7 +522,7 @@
     "ti": "Tu primer mensaje tiene 3 partes. No 10. | N1 Básico #shorts",
     "u": "https://www.youtube.com/shorts/1JubyN3dlXo",
     "pub": "2026-12-13",
-    "v": 55,
+    "v": 50,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -483,6 +573,51 @@
     "g": "",
     "sh": "",
     "al": ""
+   },
+   {
+    "k": "ig:18505180090104486",
+    "b": "cl",
+    "r": "ig",
+    "t": "carrusel",
+    "ti": "“Lo voy a pensar” no es un no",
+    "u": "https://www.instagram.com/p/Dg9ZLo6EcMZ/",
+    "pub": "2026-12-15",
+    "v": 0,
+    "l": 0,
+    "cm": 0,
+    "g": 0,
+    "sh": 0,
+    "al": 0
+   },
+   {
+    "k": "ig:18349257619248108",
+    "b": "cl",
+    "r": "ig",
+    "t": "reel",
+    "ti": "“Lo voy a pensar” no es un no",
+    "u": "https://www.instagram.com/reel/Dg9ZC2ZOuig/",
+    "pub": "2026-12-15",
+    "v": 3,
+    "l": 0,
+    "cm": 0,
+    "g": 0,
+    "sh": 0,
+    "al": 2
+   },
+   {
+    "k": "ig:17915696679303826",
+    "b": "cl",
+    "r": "ig",
+    "t": "reel",
+    "ti": "Tu primer mensaje tiene 3 partes. No 10.",
+    "u": "https://www.instagram.com/reel/Dg7DcmLxczy/",
+    "pub": "2026-12-14",
+    "v": 0,
+    "l": 0,
+    "cm": 0,
+    "g": 0,
+    "sh": 0,
+    "al": 0
    },
    {
     "k": "ig:18150801274581878",
