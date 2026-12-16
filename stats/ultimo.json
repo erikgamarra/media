@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-16",
- "generado": "2026-12-16T00:20-05:00",
+ "generado": "2026-12-16T15:30-05:00",
  "panel_kpis": [
   {
    "id": "auto-2026-12-16-cl-ig",
@@ -8,7 +8,7 @@
    "b": "cl",
    "r": "ig",
    "f": 0,
-   "p": 12,
+   "p": 13,
    "v": 21,
    "c": 0,
    "auto": 1
@@ -20,7 +20,7 @@
    "r": "yt",
    "f": 0,
    "p": 6,
-   "v": 324,
+   "v": 325,
    "c": "",
    "auto": 1
   },
@@ -31,7 +31,7 @@
    "r": "ig",
    "f": 0,
    "p": 7,
-   "v": 14,
+   "v": 15,
    "c": 0,
    "auto": 1
   },
@@ -52,8 +52,8 @@
    "b": "ml",
    "r": "yt",
    "f": 0,
-   "p": 7,
-   "v": 333,
+   "p": 8,
+   "v": 431,
    "c": "",
    "auto": 1
   },
@@ -63,7 +63,7 @@
    "b": "ql",
    "r": "pin",
    "f": 0,
-   "p": 21,
+   "p": 22,
    "v": "",
    "c": "",
    "auto": 1
@@ -75,7 +75,7 @@
    "r": "yt",
    "f": 0,
    "p": 7,
-   "v": 58,
+   "v": 61,
    "c": "",
    "auto": 1
   },
@@ -86,7 +86,7 @@
    "r": "ig",
    "f": 0,
    "p": 7,
-   "v": 76,
+   "v": 77,
    "c": "",
    "auto": 1
   },
@@ -96,7 +96,7 @@
    "b": "sc",
    "r": "tt",
    "f": 0,
-   "p": 2,
+   "p": 7,
    "v": "",
    "c": "",
    "auto": 1
@@ -136,7 +136,7 @@
    "red": "instagram",
    "cuenta": "sueldoclean",
    "metrica": "vistas_total",
-   "valor": 76
+   "valor": 77
   },
   {
    "fecha": "2026-12-16",
@@ -208,7 +208,7 @@
    "red": "instagram",
    "cuenta": "metalabventas",
    "metrica": "vistas_total",
-   "valor": 14
+   "valor": 15
   },
   {
    "fecha": "2026-12-16",
@@ -224,7 +224,7 @@
    "red": "instagram",
    "cuenta": "cierrelab",
    "metrica": "publicaciones",
-   "valor": 12
+   "valor": 13
   },
   {
    "fecha": "2026-12-16",
@@ -320,7 +320,7 @@
    "red": "youtube",
    "cuenta": "@MetaLabVentas",
    "metrica": "publicaciones",
-   "valor": 7
+   "valor": 8
   },
   {
    "fecha": "2026-12-16",
@@ -328,7 +328,7 @@
    "red": "youtube",
    "cuenta": "@MetaLabVentas",
    "metrica": "vistas_total",
-   "valor": 333
+   "valor": 431
   },
   {
    "fecha": "2026-12-16",
@@ -352,7 +352,7 @@
    "red": "youtube",
    "cuenta": "@quarterlinehq",
    "metrica": "vistas_total",
-   "valor": 58
+   "valor": 61
   },
   {
    "fecha": "2026-12-16",
@@ -376,7 +376,7 @@
    "red": "youtube",
    "cuenta": "@cierrelab",
    "metrica": "vistas_total",
-   "valor": 324
+   "valor": 325
   },
   {
    "fecha": "2026-12-16",
@@ -400,7 +400,7 @@
    "red": "tiktok",
    "cuenta": "sueldoclean",
    "metrica": "publicaciones",
-   "valor": 2
+   "valor": 7
   },
   {
    "fecha": "2026-12-16",
@@ -440,7 +440,7 @@
    "red": "pinterest",
    "cuenta": "quarterlinehq",
    "metrica": "publicaciones",
-   "valor": 21
+   "valor": 22
   }
  ],
  "errores": [
