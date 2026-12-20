@@ -48,9 +48,9 @@ def publicar_carrusel(token, ig_id, archivos, texto):
     """archivos: 2-10 imágenes JPEG (rutas o URLs) separadas por |"""
     hijos = []
     for a in archivos:
-        h = call("POST", f"{ig_id}/media", {"access_token": token, "image_url": _url(a), "is_carousel_item": "true"})["id"]
-        _esperar(h, token)
-        hijos.append(h)
+        # las imágenes quedan listas al crearlas; no se consulta su estado (ahorra llamadas: límite de la app)
+        hijos.append(call("POST", f"{ig_id}/media", {"access_token": token, "image_url": _url(a), "is_carousel_item": "true"})["id"])
+    time.sleep(5)
     cont = call("POST", f"{ig_id}/media", {"access_token": token, "media_type": "CAROUSEL",
                                            "children": ",".join(hijos), "caption": texto})["id"]
     _esperar(cont, token)
@@ -99,8 +99,13 @@ def verificar():
             print(f"[verificar] {marca}: ERROR {e}")
 
 
+class Limite(Exception):
+    pass
+
+
 def main():
-    verificar()
+    if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
+        verificar()  # solo en corridas manuales: cada llamada cuenta para el límite de la app
     ahora = datetime.now(LIMA)
     with open(COLA, newline="", encoding="utf-8") as f:
         filas = list(csv.DictReader(f))
@@ -123,6 +128,9 @@ def main():
             fila["estado"] = f"publicado:{pid}"
             print(f"OK {fila['marca']} {fila['archivo']} -> {pid}")
         except Exception as e:  # deja constancia y sigue con las demás
+            if "request limit" in str(e).lower() or '"code":4,' in str(e).replace(" ", ""):
+                print(f"LIMITE de la app de Meta; {fila['archivo'][-50:]} queda pendiente para la próxima corrida")
+                break
             fila["estado"] = f"error:{str(e)[:120]}"
             print(f"ERROR {fila['marca']} {fila['archivo']}: {e}")
         cambios += 1
