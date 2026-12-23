@@ -99,8 +99,18 @@ def verificar():
             print(f"[verificar] {marca}: ERROR {e}")
 
 
-class Limite(Exception):
-    pass
+def ya_publicado(token, ig_id, texto, tipo):
+    """Busca en las últimas publicaciones de la cuenta una con el mismo texto y tipo.
+    Meta a veces publica y aun así responde error (p. ej. 403 por límite de llamadas):
+    sin esta revisión el robot repetía la publicación en cada corrida."""
+    clave = " ".join((texto or "").split())[:80]
+    if not clave:
+        return None
+    d = call("GET", f"{ig_id}/media", {"fields": "id,caption,media_type,timestamp", "limit": 25, "access_token": token})
+    for m in d.get("data", []):
+        if " ".join((m.get("caption") or "").split())[:80] == clave and m.get("media_type") == tipo:
+            return m["id"]
+    return None
 
 
 def main():
@@ -123,13 +133,31 @@ def main():
         if not token or not ig_id:
             print(f"Sin token para {fila['marca']}; se salta {fila['archivo']}")
             continue
+        tipo = "CAROUSEL_ALBUM" if "|" in fila["archivo"] else ("VIDEO" if fila["archivo"].lower().endswith((".mp4", ".mov")) else "IMAGE")
+        try:
+            previo = ya_publicado(token, ig_id, fila["texto"], tipo)
+        except Exception as e:
+            print(f"No se pudo revisar duplicados ({str(e)[:80]}); se salta {fila['archivo'][-50:]} en esta corrida")
+            break
+        if previo:
+            fila["estado"] = f"publicado:{previo}"
+            print(f"YA ESTABA {fila['marca']} {fila['archivo'][-50:]} -> {previo} (no se repite)")
+            cambios += 1
+            continue
         try:
             pid = publicar(token, ig_id, fila["archivo"].strip(), fila["texto"])
             fila["estado"] = f"publicado:{pid}"
             print(f"OK {fila['marca']} {fila['archivo']} -> {pid}")
         except Exception as e:  # deja constancia y sigue con las demás
             if "request limit" in str(e).lower() or '"code":4,' in str(e).replace(" ", ""):
-                print(f"LIMITE de la app de Meta; {fila['archivo'][-50:]} queda pendiente para la próxima corrida")
+                print(f"LIMITE de la app de Meta en {fila['archivo'][-50:]}: {str(e)[:200]}")
+                try:
+                    previo = ya_publicado(token, ig_id, fila["texto"], tipo)
+                except Exception:
+                    previo = None
+                # si no se puede confirmar, se marca para revisión en vez de reintentar (evita duplicados)
+                fila["estado"] = f"publicado:{previo}" if previo else "revisar:limite-meta"
+                cambios += 1
                 break
             fila["estado"] = f"error:{str(e)[:120]}"
             print(f"ERROR {fila['marca']} {fila['archivo']}: {e}")
