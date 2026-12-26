@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-25",
- "doc": "panel/pubs/dias/2026-12-25",
+ "fecha": "2026-12-26",
+ "doc": "panel/pubs/dias/2026-12-26",
  "data": {
-  "d": "2026-12-25",
+  "d": "2026-12-26",
   "items": [
    {
     "k": "yt:LxkxXZ87Kk8",
@@ -12,7 +12,7 @@
     "ti": "Tu 2027 en una sola hoja",
     "u": "https://www.youtube.com/shorts/LxkxXZ87Kk8",
     "pub": "2026-12-22",
-    "v": 70,
+    "v": 75,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -470,6 +470,21 @@
     "al": 0
    },
    {
+    "k": "yt:w-6mSwRRnoU",
+    "b": "ql",
+    "r": "yt",
+    "t": "short",
+    "ti": "The overdue invoice email that gets paid",
+    "u": "https://www.youtube.com/shorts/w-6mSwRRnoU",
+    "pub": "2026-12-25",
+    "v": 4,
+    "l": 0,
+    "cm": 0,
+    "g": "",
+    "sh": "",
+    "al": ""
+   },
+   {
     "k": "yt:Hs-cLareET4",
     "b": "ql",
     "r": "yt",
@@ -507,7 +522,7 @@
     "ti": "Your pipeline says $120K. Really?",
     "u": "https://www.youtube.com/shorts/uwBn-XQflRY",
     "pub": "2026-12-22",
-    "v": 0,
+    "v": 1,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -567,7 +582,7 @@
     "ti": "Tiered sales commission, explained in 20 seconds",
     "u": "https://www.youtube.com/shorts/K1D500HcW3E",
     "pub": "2026-12-18",
-    "v": 35,
+    "v": 36,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -717,7 +732,7 @@
     "ti": "El mensaje de cierre de año para tu equipo",
     "u": "https://www.youtube.com/shorts/KbbiStcU1nM",
     "pub": "2026-12-25",
-    "v": 42,
+    "v": 36,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -963,6 +978,21 @@
     "g": "",
     "sh": "",
     "al": ""
+   },
+   {
+    "k": "ig:18158414827540939",
+    "b": "ml",
+    "r": "ig",
+    "t": "reel",
+    "ti": "Le doy a la IA mis números del año y me escribe un mensaje concreto, con nombres y con el ",
+    "u": "https://www.instagram.com/reel/DhYwKqjy8WS/",
+    "pub": "2026-12-25",
+    "v": 0,
+    "l": 0,
+    "cm": 0,
+    "g": 0,
+    "sh": 0,
+    "al": 0
    },
    {
     "k": "ig:18393778603232188",
@@ -1212,7 +1242,7 @@
     "ti": "El que más habla, pierde la venta | N1 Básico #shorts",
     "u": "https://www.youtube.com/shorts/eWKz5QbtAjw",
     "pub": "2026-12-16",
-    "v": 146,
+    "v": 149,
     "l": 1,
     "cm": 0,
     "g": "",
