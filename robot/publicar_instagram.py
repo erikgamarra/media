@@ -14,6 +14,9 @@ IG_IDS = {"METALAB": "17841422467115002", "SUELDOCLEAN": "17841454255372631", "C
 COLA = os.path.join(os.path.dirname(__file__), "..", "cola.csv")
 
 
+MAX_INTENTOS = 3
+
+
 def call(method, path, params):
     data = urllib.parse.urlencode(params).encode()
     url = f"{API}/{path}"
@@ -67,17 +70,24 @@ def publicar(token, ig_id, archivo, texto):
         params.update(media_type="REELS", video_url=url, share_to_feed="true")
     else:
         params.update(image_url=url)
-    cont = call("POST", f"{ig_id}/media", params)["id"]
+    try:
+        cont = call("POST", f"{ig_id}/media", params)["id"]
+    except RuntimeError as e:
+        raise RuntimeError(f"[crear contenedor] {e}")
     for _ in range(60):  # hasta ~10 min
         st = call("GET", cont, {"fields": "status_code", "access_token": token}).get("status_code")
         if st == "FINISHED":
             break
         if st in ("ERROR", "EXPIRED"):
-            raise RuntimeError(f"contenedor {cont}: {st}")
+            det = call("GET", cont, {"fields": "status", "access_token": token}).get("status")
+            raise RuntimeError(f"[procesar video] contenedor {cont}: {st} {det}")
         time.sleep(10)
     else:
-        raise RuntimeError(f"contenedor {cont}: no terminó de procesar")
-    return call("POST", f"{ig_id}/media_publish", {"creation_id": cont, "access_token": token})["id"]
+        raise RuntimeError(f"[procesar video] contenedor {cont}: no terminó de procesar")
+    try:
+        return call("POST", f"{ig_id}/media_publish", {"creation_id": cont, "access_token": token})["id"]
+    except RuntimeError as e:
+        raise RuntimeError(f"[publicar] {e}")
 
 
 def verificar():
@@ -121,13 +131,18 @@ def main():
         filas = list(csv.DictReader(f))
         campos = list(filas[0].keys()) if filas else ["fecha", "hora", "marca", "red", "archivo", "texto", "estado"]
     cambios = 0
+    hechas = set()  # máximo una publicación por marca en cada corrida: evita ráfagas de atrasados
     for fila in filas:
-        if fila["red"].strip().lower() != "instagram" or fila["estado"].strip().lower() != "pendiente":
+        est = fila["estado"].strip().lower()
+        intentos = int(est.split(":")[1]) if est.startswith("reintentar:") and est.split(":")[1].isdigit() else 0
+        if fila["red"].strip().lower() != "instagram" or not (est == "pendiente" or 0 < intentos < MAX_INTENTOS):
             continue
         cuando = datetime.strptime(f"{fila['fecha']} {fila['hora']}", "%Y-%m-%d %H:%M").replace(tzinfo=LIMA)
         if cuando > ahora:
             continue
         marca = fila['marca'].strip().upper()
+        if marca in hechas:
+            continue
         token = os.environ.get(f"IG_TOKEN_{marca}")
         ig_id = os.environ.get(f"IG_ID_{marca}") or IG_IDS.get(marca)
         if not token or not ig_id:
@@ -147,6 +162,7 @@ def main():
         try:
             pid = publicar(token, ig_id, fila["archivo"].strip(), fila["texto"])
             fila["estado"] = f"publicado:{pid}"
+            hechas.add(marca)
             print(f"OK {fila['marca']} {fila['archivo']} -> {pid}")
         except Exception as e:  # deja constancia y sigue con las demás
             if "request limit" in str(e).lower() or '"code":4,' in str(e).replace(" ", ""):
@@ -159,8 +175,15 @@ def main():
                 fila["estado"] = f"publicado:{previo}" if previo else "revisar:limite-meta"
                 cambios += 1
                 break
-            fila["estado"] = f"error:{str(e)[:120]}"
-            print(f"ERROR {fila['marca']} {fila['archivo']}: {e}")
+            hechas.add(marca)
+            txt = str(e)
+            if (intentos + 1 < MAX_INTENTOS) and ('"is_transient":true' in txt.replace(" ", "") or "2207085" in txt or "interno" in txt.lower()):
+                # error interno de Meta: se reintenta en la próxima corrida (antes quedaba en error para siempre)
+                fila["estado"] = f"reintentar:{intentos + 1}"
+                print(f"REINTENTO {fila['marca']} {fila['archivo']} ({intentos + 1}/{MAX_INTENTOS}): {txt[:400]}")
+            else:
+                fila["estado"] = f"error:{txt[:120]}"
+                print(f"ERROR {fila['marca']} {fila['archivo']}: {txt}")
         cambios += 1
     if cambios:
         with open(COLA, "w", newline="", encoding="utf-8") as f:
