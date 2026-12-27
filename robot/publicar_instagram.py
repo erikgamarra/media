@@ -87,7 +87,17 @@ def publicar(token, ig_id, archivo, texto):
     try:
         return call("POST", f"{ig_id}/media_publish", {"creation_id": cont, "access_token": token})["id"]
     except RuntimeError as e:
-        raise RuntimeError(f"[publicar] {e}")
+        if "2207085" not in str(e):
+            raise RuntimeError(f"[publicar] {e}")
+        # error interno de Meta al publicar un contenedor ya procesado: esperar y reintentar con el mismo contenedor
+        time.sleep(90)
+        previo = ya_publicado(token, ig_id, texto, "VIDEO" if es_video else "IMAGE")
+        if previo:
+            return previo
+        try:
+            return call("POST", f"{ig_id}/media_publish", {"creation_id": cont, "access_token": token})["id"]
+        except RuntimeError as e2:
+            raise RuntimeError(f"[publicar, 2 intentos] {e2}")
 
 
 def verificar():
