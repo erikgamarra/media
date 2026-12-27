@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-26",
- "doc": "panel/pubs/dias/2026-12-26",
+ "fecha": "2026-12-27",
+ "doc": "panel/pubs/dias/2026-12-27",
  "data": {
-  "d": "2026-12-26",
+  "d": "2026-12-27",
   "items": [
    {
     "k": "yt:LxkxXZ87Kk8",
@@ -12,7 +12,7 @@
     "ti": "Tu 2027 en una sola hoja",
     "u": "https://www.youtube.com/shorts/LxkxXZ87Kk8",
     "pub": "2026-12-22",
-    "v": 75,
+    "v": 76,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -470,6 +470,21 @@
     "al": 0
    },
    {
+    "k": "yt:T8g7RwVZ9uc",
+    "b": "ql",
+    "r": "yt",
+    "t": "short",
+    "ti": "Budget vs. actual in 10 seconds",
+    "u": "https://www.youtube.com/shorts/T8g7RwVZ9uc",
+    "pub": "2026-12-26",
+    "v": 4,
+    "l": 0,
+    "cm": 0,
+    "g": "",
+    "sh": "",
+    "al": ""
+   },
+   {
     "k": "yt:w-6mSwRRnoU",
     "b": "ql",
     "r": "yt",
@@ -582,7 +597,7 @@
     "ti": "Tiered sales commission, explained in 20 seconds",
     "u": "https://www.youtube.com/shorts/K1D500HcW3E",
     "pub": "2026-12-18",
-    "v": 36,
+    "v": 37,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -725,6 +740,36 @@
     "al": ""
    },
    {
+    "k": "yt:7jRS04oE50c",
+    "b": "ml",
+    "r": "yt",
+    "t": "short",
+    "ti": "La IA arma mi plan de enero en 1 minuto",
+    "u": "https://www.youtube.com/shorts/7jRS04oE50c",
+    "pub": "2026-12-27",
+    "v": 5,
+    "l": 0,
+    "cm": 0,
+    "g": "",
+    "sh": "",
+    "al": ""
+   },
+   {
+    "k": "yt:fvWLHiFnVc8",
+    "b": "ml",
+    "r": "yt",
+    "t": "short",
+    "ti": "¿Tu mejor equipo es el que crees?",
+    "u": "https://www.youtube.com/shorts/fvWLHiFnVc8",
+    "pub": "2026-12-26",
+    "v": 28,
+    "l": 0,
+    "cm": 0,
+    "g": "",
+    "sh": "",
+    "al": ""
+   },
+   {
     "k": "yt:KbbiStcU1nM",
     "b": "ml",
     "r": "yt",
@@ -732,7 +777,7 @@
     "ti": "El mensaje de cierre de año para tu equipo",
     "u": "https://www.youtube.com/shorts/KbbiStcU1nM",
     "pub": "2026-12-25",
-    "v": 36,
+    "v": 37,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -980,6 +1025,21 @@
     "al": ""
    },
    {
+    "k": "ig:17933023653443155",
+    "b": "ml",
+    "r": "ig",
+    "t": "reel",
+    "ti": "Filtra por equipo y ordena por proyección: el orden cambia. Un clic y ves cada equipo por ",
+    "u": "https://www.instagram.com/reel/DhbIGm6srTt/",
+    "pub": "2026-12-26",
+    "v": 0,
+    "l": 0,
+    "cm": 0,
+    "g": 0,
+    "sh": 0,
+    "al": 0
+   },
+   {
     "k": "ig:18158414827540939",
     "b": "ml",
     "r": "ig",
@@ -987,12 +1047,12 @@
     "ti": "Le doy a la IA mis números del año y me escribe un mensaje concreto, con nombres y con el ",
     "u": "https://www.instagram.com/reel/DhYwKqjy8WS/",
     "pub": "2026-12-25",
-    "v": 0,
+    "v": 1,
     "l": 0,
     "cm": 0,
     "g": 0,
     "sh": 0,
-    "al": 0
+    "al": 1
    },
    {
     "k": "ig:18393778603232188",
