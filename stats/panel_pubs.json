@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-28",
- "doc": "panel/pubs/dias/2026-12-28",
+ "fecha": "2026-12-29",
+ "doc": "panel/pubs/dias/2026-12-29",
  "data": {
-  "d": "2026-12-28",
+  "d": "2026-12-29",
   "items": [
    {
     "k": "yt:LxkxXZ87Kk8",
@@ -12,7 +12,7 @@
     "ti": "Tu 2027 en una sola hoja",
     "u": "https://www.youtube.com/shorts/LxkxXZ87Kk8",
     "pub": "2026-12-22",
-    "v": 78,
+    "v": 81,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -470,6 +470,21 @@
     "al": 0
    },
    {
+    "k": "yt:GA9v6bHYwJU",
+    "b": "ql",
+    "r": "yt",
+    "t": "short",
+    "ti": "Every unpaid invoice on one screen",
+    "u": "https://www.youtube.com/shorts/GA9v6bHYwJU",
+    "pub": "2026-12-28",
+    "v": 2,
+    "l": 0,
+    "cm": 0,
+    "g": "",
+    "sh": "",
+    "al": ""
+   },
+   {
     "k": "yt:rQeuhG4tXkk",
     "b": "ql",
     "r": "yt",
@@ -507,7 +522,7 @@
     "ti": "The overdue invoice email that gets paid",
     "u": "https://www.youtube.com/shorts/w-6mSwRRnoU",
     "pub": "2026-12-25",
-    "v": 4,
+    "v": 6,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -755,6 +770,21 @@
     "al": ""
    },
    {
+    "k": "yt:9pNIIoV23RA",
+    "b": "ml",
+    "r": "yt",
+    "t": "short",
+    "ti": "Qué escribir después de la visita",
+    "u": "https://www.youtube.com/shorts/9pNIIoV23RA",
+    "pub": "2026-12-29",
+    "v": 1,
+    "l": 0,
+    "cm": 0,
+    "g": "",
+    "sh": "",
+    "al": ""
+   },
+   {
     "k": "yt:JWw1MOoEano",
     "b": "ml",
     "r": "yt",
@@ -762,7 +792,7 @@
     "ti": "¿Cuántos leads necesitas para 1 venta?",
     "u": "https://www.youtube.com/shorts/JWw1MOoEano",
     "pub": "2026-12-28",
-    "v": 50,
+    "v": 74,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -852,7 +882,7 @@
     "ti": "Comisión escalonada, explicada fácil",
     "u": "https://www.youtube.com/shorts/wAQXJk73YrY",
     "pub": "2026-12-22",
-    "v": 51,
+    "v": 52,
     "l": 0,
     "cm": 0,
     "g": "",
