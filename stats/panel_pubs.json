@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-29",
- "doc": "panel/pubs/dias/2026-12-29",
+ "fecha": "2026-12-30",
+ "doc": "panel/pubs/dias/2026-12-30",
  "data": {
-  "d": "2026-12-29",
+  "d": "2026-12-30",
   "items": [
    {
     "k": "yt:LxkxXZ87Kk8",
@@ -102,7 +102,7 @@
     "ti": "¿Qué deuda pagas primero?",
     "u": "https://www.youtube.com/shorts/vzpAeK0Jwf0",
     "pub": "2026-12-16",
-    "v": 95,
+    "v": 96,
     "l": 2,
     "cm": 0,
     "g": "",
@@ -470,6 +470,21 @@
     "al": 0
    },
    {
+    "k": "yt:3XOT9rtHWFA",
+    "b": "ql",
+    "r": "yt",
+    "t": "short",
+    "ti": "Close the year with 5 numbers",
+    "u": "https://www.youtube.com/shorts/3XOT9rtHWFA",
+    "pub": "2026-12-29",
+    "v": 180,
+    "l": 0,
+    "cm": 0,
+    "g": "",
+    "sh": "",
+    "al": ""
+   },
+   {
     "k": "yt:GA9v6bHYwJU",
     "b": "ql",
     "r": "yt",
@@ -770,6 +785,21 @@
     "al": ""
    },
    {
+    "k": "yt:50NzsFCGYYo",
+    "b": "ml",
+    "r": "yt",
+    "t": "short",
+    "ti": "Tu pipeline en 4 columnas",
+    "u": "https://www.youtube.com/shorts/50NzsFCGYYo",
+    "pub": "2026-12-30",
+    "v": 26,
+    "l": 0,
+    "cm": 0,
+    "g": "",
+    "sh": "",
+    "al": ""
+   },
+   {
     "k": "yt:9pNIIoV23RA",
     "b": "ml",
     "r": "yt",
@@ -777,7 +807,7 @@
     "ti": "Qué escribir después de la visita",
     "u": "https://www.youtube.com/shorts/9pNIIoV23RA",
     "pub": "2026-12-29",
-    "v": 1,
+    "v": 33,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -1083,6 +1113,21 @@
     "g": "",
     "sh": "",
     "al": ""
+   },
+   {
+    "k": "ig:18139801396786242",
+    "b": "ml",
+    "r": "ig",
+    "t": "reel",
+    "ti": "El mismo día: lo que vio, la cifra que conversaron y una fecha para llamar. Y si decide en",
+    "u": "https://www.instagram.com/reel/Dhi7lAcowIs/",
+    "pub": "2026-12-29",
+    "v": 0,
+    "l": 0,
+    "cm": 0,
+    "g": 0,
+    "sh": 0,
+    "al": 0
    },
    {
     "k": "ig:17918258640665551",
