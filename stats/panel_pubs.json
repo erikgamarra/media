@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-30",
- "doc": "panel/pubs/dias/2026-12-30",
+ "fecha": "2026-12-31",
+ "doc": "panel/pubs/dias/2026-12-31",
  "data": {
-  "d": "2026-12-30",
+  "d": "2026-12-31",
   "items": [
    {
     "k": "yt:LxkxXZ87Kk8",
@@ -12,7 +12,7 @@
     "ti": "Tu 2027 en una sola hoja",
     "u": "https://www.youtube.com/shorts/LxkxXZ87Kk8",
     "pub": "2026-12-22",
-    "v": 81,
+    "v": 82,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -470,6 +470,21 @@
     "al": 0
    },
    {
+    "k": "yt:Smx5txywe-M",
+    "b": "ql",
+    "r": "yt",
+    "t": "short",
+    "ti": "Your whole sales pipeline on one tab",
+    "u": "https://www.youtube.com/shorts/Smx5txywe-M",
+    "pub": "2026-12-30",
+    "v": 7,
+    "l": 0,
+    "cm": 0,
+    "g": "",
+    "sh": "",
+    "al": ""
+   },
+   {
     "k": "yt:3XOT9rtHWFA",
     "b": "ql",
     "r": "yt",
@@ -477,7 +492,7 @@
     "ti": "Close the year with 5 numbers",
     "u": "https://www.youtube.com/shorts/3XOT9rtHWFA",
     "pub": "2026-12-29",
-    "v": 180,
+    "v": 181,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -687,7 +702,7 @@
     "ti": "3 AI prompts every sales manager should save",
     "u": "https://www.youtube.com/shorts/ODLH2mcOg3o",
     "pub": "2026-12-15",
-    "v": 16,
+    "v": 17,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -785,6 +800,21 @@
     "al": ""
    },
    {
+    "k": "yt:RULi1HZnL6c",
+    "b": "ml",
+    "r": "yt",
+    "t": "short",
+    "ti": "3 hábitos de los equipos que sí cumplen",
+    "u": "https://www.youtube.com/shorts/RULi1HZnL6c",
+    "pub": "2026-12-31",
+    "v": 48,
+    "l": 0,
+    "cm": 0,
+    "g": "",
+    "sh": "",
+    "al": ""
+   },
+   {
     "k": "yt:50NzsFCGYYo",
     "b": "ml",
     "r": "yt",
@@ -792,7 +822,7 @@
     "ti": "Tu pipeline en 4 columnas",
     "u": "https://www.youtube.com/shorts/50NzsFCGYYo",
     "pub": "2026-12-30",
-    "v": 26,
+    "v": 38,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -1113,6 +1143,36 @@
     "g": "",
     "sh": "",
     "al": ""
+   },
+   {
+    "k": "ig:18018960887763263",
+    "b": "ml",
+    "r": "ig",
+    "t": "reel",
+    "ti": "Ven la meta todos los días, miden actividad y no solo ventas, y celebran en público y corr",
+    "u": "https://www.instagram.com/reel/Dhn1_BxA_Bk/",
+    "pub": "2026-12-31",
+    "v": 0,
+    "l": 0,
+    "cm": 0,
+    "g": 0,
+    "sh": 0,
+    "al": 0
+   },
+   {
+    "k": "ig:18128376179389353",
+    "b": "ml",
+    "r": "ig",
+    "t": "reel",
+    "ti": "Nuevo, visita, negociación y separación. Si tiene 12 etapas, nadie lo actualiza. Simple se",
+    "u": "https://www.instagram.com/reel/DhluJRVssYj/",
+    "pub": "2026-12-30",
+    "v": 0,
+    "l": 0,
+    "cm": 0,
+    "g": 0,
+    "sh": 0,
+    "al": 0
    },
    {
     "k": "ig:18139801396786242",
