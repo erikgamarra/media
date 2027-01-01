@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-31",
- "doc": "panel/pubs/dias/2026-12-31",
+ "fecha": "2027-01-01",
+ "doc": "panel/pubs/dias/2027-01-01",
  "data": {
-  "d": "2026-12-31",
+  "d": "2027-01-01",
   "items": [
    {
     "k": "yt:LxkxXZ87Kk8",
@@ -470,6 +470,21 @@
     "al": 0
    },
    {
+    "k": "yt:n-B944Fu4cQ",
+    "b": "ql",
+    "r": "yt",
+    "t": "short",
+    "ti": "How to set 2027 sales quotas the fair way",
+    "u": "https://www.youtube.com/shorts/n-B944Fu4cQ",
+    "pub": "2026-12-31",
+    "v": 1,
+    "l": 0,
+    "cm": 0,
+    "g": "",
+    "sh": "",
+    "al": ""
+   },
+   {
     "k": "yt:Smx5txywe-M",
     "b": "ql",
     "r": "yt",
@@ -800,6 +815,21 @@
     "al": ""
    },
    {
+    "k": "yt:2etTmoodZeA",
+    "b": "ml",
+    "r": "yt",
+    "t": "short",
+    "ti": "3 prompts para arrancar el año comercial",
+    "u": "https://www.youtube.com/shorts/2etTmoodZeA",
+    "pub": "2027-01-01",
+    "v": 24,
+    "l": 0,
+    "cm": 0,
+    "g": "",
+    "sh": "",
+    "al": ""
+   },
+   {
     "k": "yt:RULi1HZnL6c",
     "b": "ml",
     "r": "yt",
@@ -807,7 +837,7 @@
     "ti": "3 hábitos de los equipos que sí cumplen",
     "u": "https://www.youtube.com/shorts/RULi1HZnL6c",
     "pub": "2026-12-31",
-    "v": 48,
+    "v": 37,
     "l": 0,
     "cm": 0,
     "g": "",
@@ -942,7 +972,7 @@
     "ti": "Comisión escalonada, explicada fácil",
     "u": "https://www.youtube.com/shorts/wAQXJk73YrY",
     "pub": "2026-12-22",
-    "v": 52,
+    "v": 54,
     "l": 0,
     "cm": 0,
     "g": "",
